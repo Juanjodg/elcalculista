@@ -1,0 +1,41 @@
+{
+"sueldo-neto":{"title":"Calculadora de sueldo neto 2026: de bruto a neto","desc":"Calcula tu sueldo neto mensual en 2026 a partir del bruto anual, en 12 o 14 pagas, con Seguridad Social e IRPF actualizados.","faq":[
+["¿Cuánto es 30.000 € brutos al año en neto?","Para una persona sin hijos con contrato indefinido, unos 23.124 € netos al año: 1.652 € al mes en 14 pagas o 1.927 € en 12 pagas."],
+["¿Cuánto se descuenta de Seguridad Social en la nómina?","En 2026 el trabajador paga el 6,50 % de su base de cotización con contrato indefinido (6,55 % si es temporal): contingencias comunes, desempleo, formación profesional y MEI. La base tiene un tope de 5.101,20 € al mes."],
+["¿Por qué mi nómina me retiene un IRPF distinto?","La empresa calcula la retención con el algoritmo de Hacienda y los datos que le has comunicado. Esta calculadora estima el impuesto anual que te corresponde; la diferencia se ajusta en la declaración de la renta."]]},
+"irpf":{"title":"Calculadora del IRPF 2026 por tramos","desc":"Calcula cuánto IRPF pagas en 2026, tramo a tramo, con tu tipo efectivo y marginal, el mínimo personal y la deducción para rentas bajas.","faq":[
+["¿Cuáles son los tramos del IRPF en 2026?","Con la escala general de referencia (estatal más autonómica): 19 % hasta 12.450 €, 24 % hasta 20.200 €, 30 % hasta 35.200 €, 37 % hasta 60.000 €, 45 % hasta 300.000 € y 47 % por encima. Cada comunidad autónoma fija su propia mitad, así que tu escala puede variar un poco."],
+["¿Qué diferencia hay entre tipo marginal y tipo efectivo?","El marginal es el porcentaje que pagas por el último euro que ganas. El efectivo es lo que pagas de verdad sobre todo tu sueldo, y siempre es bastante menor porque cada tramo solo se aplica a su parte de renta."],
+["¿Quien cobra el salario mínimo paga IRPF?","No. En 2026 el SMI es de 17.094 € al año y una deducción de hasta 590,89 € deja su cuota a cero. La deducción baja poco a poco y desaparece a partir de 20.048,45 €."]]},
+"bruto-anual":{"title":"Calculadora de neto a bruto 2026","desc":"Descubre qué salario bruto anual necesitas pedir para cobrar el sueldo neto mensual que quieres, en 12 o 14 pagas.","faq":[
+["¿Cuánto bruto necesito para cobrar 2.000 € netos al mes?","Sin hijos y con contrato indefinido, unos 37.450 € brutos al año si cobras en 14 pagas, o unos 31.338 € si cobras en 12."],
+["¿Por qué las ofertas de trabajo se dan en bruto anual?","Porque el neto depende de cada persona: hijos, tipo de contrato o comunidad autónoma. El bruto anual es la cifra común que paga la empresa antes de impuestos y cotizaciones."]]},
+"horas-extra":{"title":"Calculadora de horas extra: cuánto cobras neto","desc":"Calcula el valor de tu hora ordinaria y extra, y cuánto te llega neto al mes después de IRPF y Seguridad Social.","faq":[
+["¿Cuánto se paga una hora extra?","Lo que fije tu convenio colectivo o contrato, y nunca menos que una hora ordinaria. También pueden compensarse con tiempo de descanso equivalente."],
+["¿Cuántas horas extra se pueden hacer al año?","El Estatuto de los Trabajadores fija un máximo de 80 horas extraordinarias al año, sin contar las compensadas con descanso en los cuatro meses siguientes."],
+["¿Las horas extra pagan impuestos?","Sí. Cotizan a la Seguridad Social y suman a tu renta para el IRPF, por eso el neto que te llega es menor que el importe bruto."]]},
+"finiquito":{"title":"Calculadora de finiquito e indemnización 2026","desc":"Calcula tu finiquito (días trabajados, pagas extra y vacaciones) y la indemnización por fin de contrato o despido objetivo o improcedente.","faq":[
+["¿Qué incluye el finiquito?","El salario de los días trabajados del último mes, la parte proporcional de las pagas extra que no te hayan pagado y las vacaciones generadas y no disfrutadas. La indemnización, si corresponde, va aparte."],
+["¿Cuánto es la indemnización por despido improcedente?","33 días de salario por año trabajado, con un máximo de 24 mensualidades, para contratos firmados desde el 12 de febrero de 2012. El despido objetivo son 20 días por año con un máximo de 12 mensualidades."],
+["¿Si me voy voluntariamente cobro indemnización?","No, la baja voluntaria no da derecho a indemnización, pero sí a cobrar el finiquito."]]},
+"iva":{"title":"Calculadora de IVA: añadir o quitar el IVA","desc":"Añade o quita el IVA a cualquier precio con los tipos vigentes en España: 21 %, 10 % y 4 %.","faq":[
+["¿Cómo se quita el IVA de un precio?","Divide el precio entre 1,21 si el IVA es del 21 % (entre 1,10 o 1,04 para los otros tipos). No vale restar el 21 % al total: de 121 € con IVA, la base es 100 €, no 95,59 €."],
+["¿Qué productos llevan el IVA del 4 %?","Productos básicos como el pan, la leche, los huevos, las frutas, las verduras y las legumbres, además de libros, periódicos y medicamentos de uso humano."]]},
+"interes-compuesto":{"title":"Calculadora de interés compuesto con aportaciones","desc":"Calcula cuánto crecerá tu dinero con interés compuesto y aportaciones mensuales, con gráfico y tabla año a año.","faq":[
+["¿Qué es el interés compuesto?","Es reinvertir los intereses para que también generen intereses. Con el tiempo el crecimiento se acelera: los últimos años aportan mucho más que los primeros."],
+["¿Cuánto tarda en duplicarse mi dinero?","Una aproximación rápida es la regla del 72: divide 72 entre la rentabilidad anual. Al 6 % tarda unos 12 años; al 8 %, unos 9."]]},
+"prestamo":{"title":"Calculadora de préstamos e hipotecas","desc":"Calcula la cuota mensual de tu préstamo o hipoteca con el sistema francés, los intereses totales y la evolución del capital pendiente.","faq":[
+["¿Qué es el sistema francés de amortización?","Es el más usado en España: pagas siempre la misma cuota. Al principio la mayor parte son intereses y al final casi todo es capital."],
+["¿Qué diferencia hay entre TIN y TAE?","El TIN es el interés puro que se aplica al préstamo. La TAE incluye además comisiones y la frecuencia de pago, y sirve para comparar ofertas. Esta calculadora usa el TIN para la cuota."]]},
+"inflacion":{"title":"Calculadora de inflación y poder adquisitivo","desc":"Calcula cuánto valdrá tu dinero en el futuro con la inflación y cuánto necesitarás para comprar lo mismo.","faq":[
+["¿Cómo afecta la inflación a mis ahorros?","Si tu dinero no rinde al menos la inflación, pierde valor real cada año. Con un 3 % anual, 1.000 € de hoy compran lo mismo que unos 744 € dentro de 10 años."],
+["¿Qué inflación debo usar?","El objetivo del Banco Central Europeo es un 2 % a medio plazo; para cálculos prudentes muchas personas usan entre un 2 % y un 3 %."]]},
+"objetivo":{"title":"Calculadora de objetivo de ahorro mensual","desc":"Calcula cuánto tienes que ahorrar cada mes para llegar a una meta: entrada de un piso, coche o fondo de emergencia.","faq":[
+["¿Cuánto tengo que ahorrar al mes para juntar 30.000 € en 5 años?","Partiendo de 2.000 € y con un 3 % de rentabilidad anual, unos 428 € al mes. Sin rentabilidad serían unos 467 €."],
+["¿Dónde guardo el dinero para una meta a corto plazo?","Para metas de menos de 3–5 años suele usarse un producto sin riesgo, como cuentas remuneradas, depósitos o Letras del Tesoro, para no depender de la bolsa."]]},
+"rentabilidad":{"title":"Calculadora de rentabilidad anual (CAGR)","desc":"Calcula la rentabilidad anual compuesta real de una inversión a partir de su valor inicial, final y los años.","faq":[
+["¿Qué es el CAGR?","La tasa de crecimiento anual compuesta: la rentabilidad constante cada año que habría llevado tu inversión del valor inicial al final. Es más honesta que dividir la ganancia total entre los años."]]},
+"independencia":{"title":"Calculadora de independencia financiera (FIRE)","desc":"Calcula cuándo podrías vivir de tus inversiones con la regla del 4 %, según tus gastos, tu patrimonio y tu ahorro mensual.","faq":[
+["¿Qué es la regla del 4 %?","Es una referencia que dice que puedes retirar cada año alrededor del 4 % de tu cartera con poco riesgo de agotarla en 30 años. Equivale a necesitar unas 25 veces tus gastos anuales."],
+["¿Cuánto dinero necesito para la independencia financiera?","Con 1.800 € de gastos al mes (21.600 € al año) y la regla del 4 %, unos 540.000 € invertidos."]]}
+}

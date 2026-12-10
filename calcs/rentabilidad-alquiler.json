@@ -1,0 +1,121 @@
+{
+ "id": "alquiler",
+ "t": "Rentabilidad de un piso en alquiler",
+ "d": "Qué rentabilidad bruta y neta te deja comprar un piso para alquilarlo.",
+ "how": "Inversión total = precio + gastos de compra (impuestos, notaría, registro). Rentabilidad bruta = alquiler anual / inversión. Rentabilidad neta = (alquiler cobrado − gastos anuales) / inversión. No incluye hipoteca ni IRPF.",
+ "f": [
+  {
+   "k": "precio",
+   "l": "Precio de compra",
+   "u": "€",
+   "d": 150000,
+   "min": 0,
+   "max": 100000000,
+   "step": 1000
+  },
+  {
+   "k": "compra",
+   "l": "Gastos de compra e impuestos",
+   "u": "%",
+   "d": 10,
+   "min": 0,
+   "max": 30,
+   "step": 0.5
+  },
+  {
+   "k": "renta",
+   "l": "Alquiler mensual",
+   "u": "€",
+   "d": 850,
+   "min": 0,
+   "max": 1000000,
+   "step": 10
+  },
+  {
+   "k": "gastos",
+   "l": "Gastos anuales (IBI, comunidad, seguro)",
+   "u": "€",
+   "d": 1500,
+   "min": 0,
+   "max": 1000000,
+   "step": 50
+  },
+  {
+   "k": "vacio",
+   "l": "Meses vacío al año",
+   "u": "meses",
+   "d": 1,
+   "min": 0,
+   "max": 12,
+   "step": 1
+  }
+ ],
+ "o": [
+  {
+   "k": "inv",
+   "l": "Inversión total",
+   "e": "precio*(1+compra/100)",
+   "fmt": "eur",
+   "oculto": true
+  },
+  {
+   "k": "cobro",
+   "l": "Alquiler cobrado al año",
+   "e": "renta*(12-vacio)",
+   "fmt": "eur",
+   "oculto": true
+  },
+  {
+   "k": "neta",
+   "l": "Rentabilidad neta",
+   "e": "(cobro-gastos)/inv*100",
+   "fmt": "pct"
+  },
+  {
+   "k": "bruta",
+   "l": "Rentabilidad bruta",
+   "e": "renta*12/inv*100",
+   "fmt": "pct"
+  },
+  {
+   "k": "benef",
+   "l": "Beneficio anual",
+   "e": "cobro-gastos",
+   "fmt": "eur",
+   "bar": true
+  },
+  {
+   "k": "rec",
+   "l": "Años para recuperar la inversión",
+   "e": "cobro>gastos ? inv/(cobro-gastos) : 0",
+   "fmt": "anos"
+  },
+  {
+   "k": "gas",
+   "l": "Gastos",
+   "e": "gastos",
+   "fmt": "eur",
+   "bar": true,
+   "oculto": true
+  },
+  {
+   "k": "per",
+   "l": "Renta perdida por meses vacíos",
+   "e": "renta*vacio",
+   "fmt": "eur",
+   "bar": true,
+   "oculto": true
+  }
+ ],
+ "barras": "Reparto del alquiler anual potencial",
+ "faq": [
+  [
+   "¿Qué es una buena rentabilidad para un piso en alquiler?",
+   "Como referencia, muchos inversores buscan una rentabilidad neta de al menos el 4–6 % anual antes de impuestos; por debajo, el riesgo y el trabajo de gestión suelen no compensar frente a otras inversiones."
+  ],
+  [
+   "¿Qué diferencia hay entre rentabilidad bruta y neta?",
+   "La bruta solo divide el alquiler anual entre lo invertido. La neta descuenta además gastos como IBI, comunidad, seguro y los meses sin inquilino, y es la que importa."
+  ]
+ ]
+}
