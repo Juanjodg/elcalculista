@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="es" data-static="1" data-page=""><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>El Calculista: calculadoras de sueldo, impuestos y finanzas 2026</title>
+<meta name="description" content="Calculadoras gratis y actualizadas a 2026: sueldo neto, IRPF, finiquito, horas extra, IVA, hipoteca, interés compuesto y más. Resultados al instante.">
+<link rel="canonical" href="https://elcalculista.es/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="El Calculista"><meta property="og:title" content="El Calculista: calculadoras de sueldo, impuestos y finanzas 2026"><meta property="og:description" content="Calculadoras gratis y actualizadas a 2026: sueldo neto, IRPF, finiquito, horas extra, IVA, hipoteca, interés compuesto y más. Resultados al instante."><meta property="og:url" content="https://elcalculista.es/"><meta property="og:locale" content="es_ES">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest">
+<meta property="og:image" content="https://elcalculista.es/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#0b0b0c">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebApplication","name":"Calculadora de sueldo neto 2026: de bruto a neto","url":"https://elcalculista.es/","applicationCategory":"FinanceApplication","operatingSystem":"Any","inLanguage":"es-ES","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Cuánto es 30.000 € brutos al año en neto?","acceptedAnswer":{"@type":"Answer","text":"Para una persona sin hijos con contrato indefinido, unos 23.124 € netos al año: 1.652 € al mes en 14 pagas o 1.927 € en 12 pagas."}},{"@type":"Question","name":"¿Cuánto se descuenta de Seguridad Social en la nómina?","acceptedAnswer":{"@type":"Answer","text":"En 2026 el trabajador paga el 6,50 % de su base de cotización con contrato indefinido (6,55 % si es temporal): contingencias comunes, desempleo, formación profesional y MEI. La base tiene un tope de 5.101,20 € al mes."}},{"@type":"Question","name":"¿Por qué mi nómina me retiene un IRPF distinto?","acceptedAnswer":{"@type":"Answer","text":"La empresa calcula la retención con el algoritmo de Hacienda y los datos que le has comunicado. Esta calculadora estima el impuesto anual que te corresponde; la diferencia se ajusta en la declaración de la renta."}}]}]</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: directo, seguro, de herramienta profesional
+   IDEA: una calculadora de bolsillo negra con teclas y pantalla naranjas
+   PICTURE: la cifra resultado enorme en naranja junto a los datos
+   COLOUR and TYPE: negro, naranja #ff6a13, blanco cálido; Inter Tight + Inter
+   LAYOUT: cabecera naranja con pestañas, datos 1/3 y resultado 2/3 sobre negro */
+:root,:root[data-theme]{color-scheme:dark;--bg:#0b0b0c;--ink:#f5f2ed;--mut:#a39e97;--rule:#2b2927;--a1:#ff6a13;--a2:#6e3612;--a3:#f5f2ed;--a4:#8f8a84;--hd:#ff6a13;--card:#151413;--on:#0b0b0c}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.big{margin:0;font-family:"Inter Tight",Inter,system-ui,sans-serif;font-weight:800;letter-spacing:-.02em;line-height:1.05;text-wrap:balance;margin:0}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.fig{position:relative;min-height:320px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:rgba(11,11,12,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--rule)}
+.top .wrap{display:flex;align-items:center;gap:16px;min-height:64px;padding:0 max(5vw,16px)}
+.logo{display:inline-flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font:800 20px/1 "Inter Tight",Inter,sans-serif;letter-spacing:-.02em;flex:none}
+.logo svg{width:32px;height:32px;flex:none}
+.srch{position:relative;flex:1;max-width:460px;margin-left:auto}
+.srch input{width:100%;border:1px solid var(--rule);background:var(--card);color:var(--ink);border-radius:10px;padding:0 14px 0 40px;height:44px;font:16px Inter,sans-serif;outline:0}
+.srch input:focus{border-color:var(--a1);box-shadow:0 0 0 3px rgba(255,106,19,.25)}
+.srch>svg{position:absolute;left:13px;top:13px;width:18px;height:18px;stroke:var(--mut);fill:none;stroke-width:2}
+.sr{position:absolute;left:0;right:0;top:50px;background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:6px;list-style:none;margin:0;box-shadow:0 16px 40px rgba(0,0,0,.5)}
+.sr[hidden]{display:none}.sr a{display:block;padding:10px 12px;border-radius:8px;color:var(--ink);text-decoration:none}.sr a span{display:block;font-size:13px;color:var(--mut)}
+.sr a:hover,.sr a.on{background:#211f1d}.sr li.no{padding:10px 12px;color:var(--mut);font-size:14px}
+.fablink{flex:none;color:var(--on);background:var(--a1);text-decoration:none;font-weight:700;font-size:14px;padding:0 14px;height:40px;display:inline-flex;align-items:center;border-radius:10px}
+@media(max-width:640px){.logo b{display:none}.top .wrap{gap:10px}}
+.hero{background:var(--a1);color:var(--on)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h2{font-size:clamp(34px,5.4vw,60px);max-width:16ch}
+.hero p{margin:16px 0 22px;max-width:52ch;color:rgba(11,11,12,.8);font-size:18px;font-weight:500}
+.badges{display:flex;flex-wrap:wrap;gap:8px}.badges span{background:rgba(11,11,12,.1);border-radius:999px;padding:7px 14px;font-weight:600;font-size:14px}
+.demo{background:var(--bg);color:var(--ink);border-radius:20px;padding:24px;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.demo .l{color:var(--mut);font-size:14px}.demo .v{font:800 clamp(38px,5vw,56px)/1 "Inter Tight",sans-serif;color:var(--a1);margin:8px 0 16px;letter-spacing:-.02em;white-space:nowrap}
+.demo .in{display:flex;justify-content:space-between;border:1px solid var(--rule);border-radius:10px;padding:12px 14px;margin:8px 0 18px;font-weight:600}
+.demo .in em{font-style:normal;color:var(--mut);font-weight:500}
+.demo .sbar{margin:0 0 10px}.demo .k{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--mut)}.demo .k i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}}
+.cats h2{font-size:clamp(26px,3.4vw,36px);margin-bottom:6px}.cats>.wrap>p{color:var(--mut);margin:0 0 24px}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}
+.cc{background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:20px;scroll-margin-top:84px}
+.cc h3{display:flex;align-items:center;gap:12px;margin:0 0 10px;font:700 19px "Inter Tight",sans-serif}
+.ic{width:40px;height:40px;border-radius:10px;background:rgba(255,106,19,.14);display:grid;place-items:center;flex:none}.ic svg{width:22px;height:22px;stroke:var(--a1);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.cc a{display:flex;justify-content:space-between;gap:10px;padding:10px 4px;border-top:1px solid var(--rule);color:var(--ink);text-decoration:none;font-weight:500}
+.cc a:hover{color:var(--a1)}.cc a::after{content:"→";color:var(--mut)}
+.crumbs{font-size:14px;color:var(--mut);margin-bottom:14px;display:flex;flex-wrap:wrap;gap:6px}.crumbs a{color:var(--mut);text-decoration:none}.crumbs a:hover{color:var(--a1)}
+[hidden]{display:none!important}
+</style>
+<header class="top"><div class="wrap">
+<a class="logo" href="/" id="home"><svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="8" fill="#ff6a13"/><rect x="7" y="6" width="20" height="8" rx="2" fill="#0b0b0c"/><g fill="#0b0b0c"><rect x="7" y="17" width="5" height="4" rx="1"/><rect x="14.5" y="17" width="5" height="4" rx="1"/><rect x="22" y="17" width="5" height="4" rx="1"/><rect x="7" y="23.5" width="5" height="4" rx="1"/><rect x="14.5" y="23.5" width="5" height="4" rx="1"/></g><rect x="22" y="23.5" width="5" height="4" rx="1" fill="#f5f2ed"/></svg><b>El Calculista</b></a>
+<div class="srch" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="sq" type="search" placeholder="Buscar calculadora: sueldo, IRPF, hipoteca…" aria-label="Buscar calculadora" autocomplete="off"><ul class="sr" id="sr" hidden></ul></div>
+<a class="fablink" href="#fabrica" id="fablink" hidden>+ Fábrica</a>
+</div></header>
+<section class="band hero" id="hero"><div class="wrap">
+<div><h2>Calculadoras de sueldo, impuestos y finanzas</h2>
+<p>Haz los números antes de decidir: tu sueldo neto, el IRPF, un finiquito, cuánto crece tu dinero o cuánto cuesta una hipoteca. Gratis, sin registro y con las cifras oficiales de 2026.</p>
+<div class="badges"><span id="ncalc">13 calculadoras</span><span>Cifras 2026</span><span>Gratis y sin registro</span></div></div>
+<div class="demo" aria-label="Ejemplo de cálculo"><div class="l">Salario bruto anual</div><div class="in">30.000 €<em>14 pagas</em></div>
+<div class="l">Sueldo neto al mes</div><div class="v">1.651,71 €</div>
+<div class="sbar"><i style="width:77.1%;background:var(--a1)"></i><i style="width:16.4%;background:var(--a3)"></i><i style="width:6.5%;background:var(--a4)"></i></div>
+<div class="k"><span><i style="background:var(--a1)"></i>Neto 23.124 €</span><span><i style="background:var(--a3)"></i>IRPF 4.926 €</span><span><i style="background:var(--a4)"></i>S. Social 1.950 €</span></div></div>
+</div></section>
+<section class="band cats" id="cats"><div class="wrap"><h2>Todas las calculadoras</h2><p>Elige por tema. Cada una explica cómo calcula y con qué cifras.</p><div class="cgrid" id="cgrid"></div></div></section>
+
+<style>
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:clamp(24px,4vw,56px);align-items:start}
+.phead{margin-bottom:24px}.phead h1{font-size:clamp(30px,4.4vw,46px);margin:0 0 8px}.phead p{color:var(--mut);margin:0;max-width:62ch;font-size:17px}
+.fl{display:block;margin-bottom:16px}
+.fl>span:first-child{display:block;font-size:14px;font-weight:500;margin-bottom:6px}
+.inp{display:flex;align-items:center;border:1px solid var(--rule);border-radius:8px;background:var(--bg)}
+.inp:focus-within{border-color:var(--a1);box-shadow:0 0 0 3px rgba(255,106,19,.3)}
+.inp input{flex:1;border:0;background:none;color:var(--ink);font:500 16px Inter,sans-serif;padding:12px;min-height:44px;outline:0;font-variant-numeric:tabular-nums}
+.inp select{flex:1;border:0;background:none;color:var(--ink);font:500 16px Inter,sans-serif;padding:12px;min-height:44px;outline:0}.inp select option{background:var(--bg)}
+.inp em{font-style:normal;color:var(--mut);padding:0 12px;font-size:14px;white-space:nowrap}
+.btn{border:1px solid var(--rule);background:none;color:var(--ink);font:500 14px Inter,sans-serif;padding:10px 16px;min-height:44px;border-radius:8px;cursor:pointer}
+.btn:hover{border-color:var(--a1)}.btn:focus-visible{outline:2px solid var(--a1)}
+.res{background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:clamp(18px,3vw,32px)}
+.lab{color:var(--mut);font-size:15px;margin:0}
+.big{font-size:clamp(44px,8vw,84px);color:var(--a1);margin:6px 0 18px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px 24px;border-top:1px solid var(--rule);padding-top:16px;margin-bottom:20px}
+.stats b{display:block;font-size:20px;font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums}
+.stats span{font-size:13px;color:var(--mut)}
+.leg{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--mut);margin-bottom:6px}
+.leg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.leg i.d{height:0;border-top:2px dashed var(--ink);border-radius:0;vertical-align:3px}
+#bars[hidden],.fig[hidden],#xl[hidden]{display:none}
+.sbar{display:flex;height:34px;border-radius:8px;overflow:hidden;margin:4px 0 18px}.sbar i{display:block;height:100%}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto 4.5em;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--rule);font-size:15px}
+.row b{font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums;text-align:right}.row em{font-style:normal;color:var(--mut);text-align:right;font-size:13px;font-variant-numeric:tabular-nums}
+.row span i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:8px;vertical-align:-1px}
+svg .gr{stroke:var(--rule)}svg .tk{fill:var(--mut);font:12px Inter,sans-serif}
+.fig svg{cursor:crosshair;touch-action:pan-y}.tip{position:absolute;pointer-events:none;background:#000;border:1px solid var(--rule);border-radius:10px;padding:8px 12px;font-size:13px;line-height:1.5;white-space:nowrap;box-shadow:0 8px 24px rgba(0,0,0,.5);z-index:2}
+.tip b{display:block;font-weight:600;color:var(--ink)}.tip i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:6px}
+.acts{display:flex;align-items:center;gap:12px;margin-top:16px;padding-top:16px;border-top:1px solid var(--rule)}
+.exb{padding-top:0}.excard{background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:clamp(18px,3vw,32px)}
+.excard h2{font-size:clamp(22px,3vw,28px);margin-bottom:6px}.excard p{color:var(--mut);margin:0 0 12px}
+.rel h2{font-size:26px;margin-bottom:16px}.rgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.rgrid a{display:block;background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:16px 18px;color:var(--ink);text-decoration:none}
+.rgrid a:hover{border-color:var(--a1)}.rgrid a b{display:block;font-weight:600;margin-bottom:4px}.rgrid a span{font-size:14px;color:var(--mut)}
+@media(max-width:760px){.calc{grid-template-columns:1fr}.res{order:-1}}
+</style>
+<style>
+.fab{background:var(--card);border-bottom:1px solid var(--rule)}.fab h2{color:var(--a1)}
+.fabg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.fab h2{font-size:32px;margin-bottom:8px}.fab h3{font-size:17px;margin:22px 0 6px}.fab p{color:var(--mut);margin:0 0 16px;max-width:60ch}
+.fab textarea{width:100%;border:1px solid var(--rule);border-radius:8px;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,sans-serif;padding:12px;resize:vertical}
+.fab textarea:focus{outline:2px solid var(--a1);border-color:var(--a1)}#js{font:13px/1.45 ui-monospace,Menlo,monospace;margin:8px 0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px}.chips button{border:1px solid var(--rule);background:var(--bg);color:var(--ink);border-radius:20px;padding:8px 14px;min-height:40px;font:14px Inter,sans-serif;cursor:pointer}
+.chips button:hover{border-color:var(--a1)}
+.pri{background:var(--a1);border-color:var(--a1);color:var(--on);font-weight:700}.pri:hover{background:#ff8238}.pri:disabled{opacity:.6;cursor:wait}
+#gst{display:block;margin-top:10px;font-size:15px;min-height:1.5em}#gst.bad{color:#ff8a80}
+#mine{list-style:none;padding:0;margin:0}#mine li{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;padding:8px 0;border-bottom:1px solid var(--rule)}
+#mine li a{color:var(--a1);text-decoration:none;font-weight:600;flex:1}#mine li span,.mut{color:var(--mut);font-size:13px}.btn.sm{min-height:36px;padding:6px 12px}
+@media(max-width:760px){.fabg{grid-template-columns:1fr}}
+</style>
+<section class="band fab" id="fab" hidden><div class="wrap fabg">
+<div><h2>Fábrica de calculadoras</h2>
+<p>Describe la calculadora que necesitas y se construye sola: campos, fórmulas, resultado y desglose. Pruébala abajo y guárdala: aparecerá como una pestaña más.</p>
+<div id="gen" hidden><textarea id="q" rows="3" placeholder="Ej.: cuota de autónomos 2026 según mis ingresos netos mensuales"></textarea>
+<div class="chips"><button type="button">Cuota de autónomos 2026 según rendimientos netos</button><button type="button">Cuánto cobrar por hora como freelance</button><button type="button">Coste real mensual de tener coche</button><button type="button">Prestación por desempleo (paro)</button></div>
+<button class="btn pri" id="go" type="button">Crear calculadora</button></div>
+<p id="noai">El generador automático funciona al abrir la página dentro de Claude. Aquí puedes crear o ajustar calculadoras editando su definición.</p>
+<span id="gst" role="status"></span></div>
+<div><details id="jd"><summary>Editar la definición (JSON)</summary><textarea id="js" rows="14" spellcheck="false" aria-label="Definición de la calculadora"></textarea><button class="btn" id="apply" type="button">Aplicar cambios</button></details>
+<p style="margin-top:14px"><button class="btn pri" id="save" type="button">Guardar en la web</button></p>
+<h3>Calculadoras creadas</h3><ul id="mine"></ul></div>
+</div></section>
+<main class="band"><div class="wrap phead"><div class="crumbs" id="crumbs"></div><h1 id="t">Calculadora de sueldo neto 2026: de bruto a neto</h1><p id="d">Calcula tu sueldo neto mensual en 2026 a partir del bruto anual, en 12 o 14 pagas, con Seguridad Social e IRPF actualizados.</p></div><div class="wrap calc">
+<form class="form" id="form" autocomplete="off"><div id="fields"></div>
+<button type="button" class="btn" id="reset">Restablecer valores</button></form>
+<section class="res" aria-live="polite">
+<p class="lab" id="lab"></p><div class="big" id="big"></div>
+<div class="stats" id="stats"></div>
+<div class="leg" id="leg"></div>
+<div id="bars" hidden></div><div class="fig" id="fig1"><svg id="ch" role="img" aria-label="Evolución año a año"></svg><div class="tip" id="tip1" hidden></div></div>
+<p class="lab" id="xl" style="font-size:13px;text-align:right;margin-top:4px">Años</p>
+<div class="acts"><button type="button" class="btn sm" id="share">Copiar enlace</button><span id="shs" class="mut"></span></div>
+</section>
+</div></main>
+
+<section class="band exb" id="exb" hidden><div class="wrap"><div class="excard"><h2 id="ext"></h2><p id="exs"></p><div class="fig" id="fig2"><svg id="ch2" role="img" aria-label="Gráfico comparativo"></svg><div class="tip" id="tip2" hidden></div></div></div></div></section>
+<style>
+.more{border-top:1px solid var(--rule)}
+.more .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:clamp(24px,4vw,56px)}
+.more h2{font-size:26px;margin-bottom:10px}
+#how{max-width:65ch}#how code{background:var(--card);padding:2px 6px;border-radius:4px;font-size:14px}
+details summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{padding:8px 10px;border-bottom:1px solid var(--rule);text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}th{font-weight:600;color:var(--mut)}
+@media(max-width:760px){.more .wrap{grid-template-columns:1fr}}
+footer{background:#000;color:var(--mut);font-size:14px;border-top:3px solid var(--a1)}
+footer p{margin:0;max-width:75ch}
+</style>
+<section class="band more"><div class="wrap">
+<div><h2>Cómo se calcula</h2><div id="how">Seguridad Social del trabajador 2026: <code>6,50 %</code> (contingencias comunes 4,70 + desempleo 1,55 + FP 0,10 + MEI 0,15), con tope en la base máxima de 61.214,40 €/año. IRPF: se restan cotizaciones, 2.000 € de gastos y la reducción por rendimientos del trabajo; se aplica la escala y se descuenta el mínimo personal (5.550 €) y por hijos. Incluye la deducción que deja exento el SMI. Es el impuesto anual estimado: la retención de tu nómina puede variar algo.</div></div>
+<div><details id="det"><summary id="dsum">Ver tabla año a año</summary><div class="scroll"><table id="tab"></table></div></details></div>
+</div></section>
+<section class="band rel" id="relb"><div class="wrap"><h2>Calculadoras relacionadas</h2><div class="rgrid" id="rel"></div></div></section>
+<style>
+.seo{border-top:1px solid var(--rule)}.seo .wrap{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.seo h2{font-size:26px;margin:0 0 14px}.seo h3{font:600 17px/1.4 Inter,sans-serif;margin:20px 0 6px}.seo p{margin:0;color:var(--mut);max-width:68ch}
+.all{list-style:none;margin:0;padding:0;display:grid;gap:2px}.all a{display:block;padding:10px 12px;border-radius:8px;color:var(--ink);text-decoration:none;font-weight:500}
+.all a:hover,.all a[aria-current]{background:var(--card);color:var(--a1)}
+@media(max-width:760px){.seo .wrap{grid-template-columns:1fr}}
+</style><section class="band seo"><div class="wrap"><div><h2>Preguntas frecuentes</h2><h3>¿Cuánto es 30.000 € brutos al año en neto?</h3><p>Para una persona sin hijos con contrato indefinido, unos 23.124 € netos al año: 1.652 € al mes en 14 pagas o 1.927 € en 12 pagas.</p><h3>¿Cuánto se descuenta de Seguridad Social en la nómina?</h3><p>En 2026 el trabajador paga el 6,50 % de su base de cotización con contrato indefinido (6,55 % si es temporal): contingencias comunes, desempleo, formación profesional y MEI. La base tiene un tope de 5.101,20 € al mes.</p><h3>¿Por qué mi nómina me retiene un IRPF distinto?</h3><p>La empresa calcula la retención con el algoritmo de Hacienda y los datos que le has comunicado. Esta calculadora estima el impuesto anual que te corresponde; la diferencia se ajusta en la declaración de la renta.</p></div>
+<aside aria-label="Todas las calculadoras"><h2>Todas las calculadoras</h2><ul class="all"><li><a href="/sueldo-neto/">Sueldo neto 2026: de bruto a neto</a></li><li><a href="/irpf/">IRPF 2026 por tramos</a></li><li><a href="/bruto-anual/">Neto a bruto 2026</a></li><li><a href="/horas-extra/">Horas extra: cuánto cobras neto</a></li><li><a href="/finiquito/">Finiquito e indemnización 2026</a></li><li><a href="/iva/">IVA: añadir o quitar el IVA</a></li><li><a href="/interes-compuesto/">Interés compuesto con aportaciones</a></li><li><a href="/prestamo/">Préstamos e hipotecas</a></li><li><a href="/inflacion/">Inflación y poder adquisitivo</a></li><li><a href="/objetivo/">Objetivo de ahorro mensual</a></li><li><a href="/rentabilidad/">Rentabilidad anual (CAGR)</a></li><li><a href="/independencia/">Independencia financiera (FIRE)</a></li><li><a href="/alquiler/">Rentabilidad de un piso en alquiler</a></li></ul></aside></div></section>
+<script type="application/json" id="extra">[{"id":"alquiler","t":"Rentabilidad de un piso en alquiler","d":"Qué rentabilidad bruta y neta te deja comprar un piso para alquilarlo.","how":"Inversión total = precio + gastos de compra (impuestos, notaría, registro). Rentabilidad bruta = alquiler anual / inversión. Rentabilidad neta = (alquiler cobrado − gastos anuales) / inversión. No incluye hipoteca ni IRPF.","f":[{"k":"precio","l":"Precio de compra","u":"€","d":150000,"min":0,"max":100000000,"step":1000},{"k":"compra","l":"Gastos de compra e impuestos","u":"%","d":10,"min":0,"max":30,"step":0.5},{"k":"renta","l":"Alquiler mensual","u":"€","d":850,"min":0,"max":1000000,"step":10},{"k":"gastos","l":"Gastos anuales (IBI, comunidad, seguro)","u":"€","d":1500,"min":0,"max":1000000,"step":50},{"k":"vacio","l":"Meses vacío al año","u":"meses","d":1,"min":0,"max":12,"step":1}],"o":[{"k":"inv","l":"Inversión total","e":"precio*(1+compra/100)","fmt":"eur","oculto":true},{"k":"cobro","l":"Alquiler cobrado al año","e":"renta*(12-vacio)","fmt":"eur","oculto":true},{"k":"neta","l":"Rentabilidad neta","e":"(cobro-gastos)/inv*100","fmt":"pct"},{"k":"bruta","l":"Rentabilidad bruta","e":"renta*12/inv*100","fmt":"pct"},{"k":"benef","l":"Beneficio anual","e":"cobro-gastos","fmt":"eur","bar":true},{"k":"rec","l":"Años para recuperar la inversión","e":"cobro>gastos ? inv/(cobro-gastos) : 0","fmt":"anos"},{"k":"gas","l":"Gastos","e":"gastos","fmt":"eur","bar":true,"oculto":true},{"k":"per","l":"Renta perdida por meses vacíos","e":"renta*vacio","fmt":"eur","bar":true,"oculto":true}],"barras":"Reparto del alquiler anual potencial","faq":[["¿Qué es una buena rentabilidad para un piso en alquiler?","Como referencia, muchos inversores buscan una rentabilidad neta de al menos el 4–6 % anual antes de impuestos; por debajo, el riesgo y el trabajo de gestión suelen no compensar frente a otras inversiones."],["¿Qué diferencia hay entre rentabilidad bruta y neta?","La bruta solo divide el alquiler anual entre lo invertido. La neta descuenta además gastos como IBI, comunidad, seguro y los meses sin inquilino, y es la que importa."]],"cat":"vivienda"}]</script>
+<footer class="band"><div class="wrap"><p>Herramienta orientativa con fines educativos. Las calculadoras de inversión no tienen en cuenta impuestos ni comisiones. Las laborales usan las cifras de 2026 (SMI, cotizaciones, escala del IRPF de referencia) para un caso general; tu comunidad autónoma, convenio y situación familiar pueden cambiar el resultado. No constituye asesoramiento financiero ni fiscal. Las rentabilidades pasadas no garantizan las futuras.</p></div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const F=new Intl.NumberFormat('es-ES',{style:'currency',currency:'EUR',maximumFractionDigits:0,useGrouping:'always'}).format;
+const F2=new Intl.NumberFormat('es-ES',{style:'currency',currency:'EUR',minimumFractionDigits:2,maximumFractionDigits:2,useGrouping:'always'}).format;
+const FC=v=>new Intl.NumberFormat('es-ES',{notation:'compact',maximumFractionDigits:1}).format(v)+' €';
+const P=v=>v.toLocaleString('es-ES',{maximumFractionDigits:2})+' %';
+const ESC=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+// simula ahorro mensual con aportación al final de cada mes; devuelve series anuales
+const grow=(ini,mes,r,n)=>{const m=r/100/12;let b=ini,ap=ini;const a=[ap],g=[0],t=[b];for(let y=1;y<=n;y++){for(let k=0;k<12;k++){b=b*(1+m)+mes;ap+=mes}a.push(ap);g.push(b-ap);t.push(b)}return{b,ap,a,g,t}};
+
+// ---- Cifras 2026 ----
+const BMAX=5101.20*12, SMI=17094;
+const ESCALA=[[12450,19],[20200,24],[35200,30],[60000,37],[300000,45],[Infinity,47]];
+const tram=b=>{let r=0,prev=0;const out=[];for(const[t,p]of ESCALA){if(b<=prev)break;const part=Math.min(b,t)-prev;out.push([prev,t,p,part,part*p/100]);r+=part*p/100;prev=t}return{r,out}};
+const ss=(B,temp)=>{const base=Math.min(B,BMAX),ex=Math.max(B-BMAX,0);const t1=Math.min(ex,BMAX*.1),t2=Math.min(Math.max(ex-BMAX*.1,0),BMAX*.4),t3=Math.max(ex-BMAX*.5,0);return base*(temp?6.55:6.5)/100+(t1*1.15+t2*1.25+t3*1.46)/100*.19/1.15};
+const irpf=(B,h=0,temp=0)=>{const s=ss(B,temp),rn=Math.max(B-s-2000,0);let red=0;if(rn<=14852)red=7302;else if(rn<=17673.52)red=7302-1.75*(rn-14852);else if(rn<=19747.5)red=2364.34-1.14*(rn-17673.52);
+ const bl=Math.max(rn-red,0),kids=[2400,2700,4000,4500];let mpf=5550;for(let i=0;i<h;i++)mpf+=kids[Math.min(i,3)];
+ const T=tram(bl),cuota=Math.max(T.r-tram(Math.min(mpf,bl)).r,0),d0=B<=SMI?590.89:B<20048.45?590.89-.2*(B-SMI):0,ded=Math.min(Math.max(d0,0),cuota),tax=cuota-ded;
+ const mg=(ESCALA.find(([t])=>bl<t)||[0,47])[1];return{s,rn,red,bl,mpf,T,cuota,ded,tax,net:B-s-tax,mg}};
+const brk=x=>[{n:'Sueldo neto',c:'var(--a1)',v:x.net},{n:'IRPF',c:'var(--a3)',v:x.tax},{n:'Seguridad Social',c:'var(--a2)',v:x.s}];
+const PAGAS=['12 pagas','14 pagas'],CT=['Indefinido','Temporal'],np=i=>i?14:12;
+
+const BASE=[
+{id:'sueldo-neto',t:'Sueldo neto',d:'Cuánto cobrarás al mes a partir de tu salario bruto anual, descontando Seguridad Social e IRPF.',
+f:[['B','Salario bruto anual','€',30000,0,1e7,500],['p','Número de pagas',PAGAS,1],['h','Hijos a cargo','hijos',0,0,10,1],['ct','Tipo de contrato',CT,0]],
+how:'Seguridad Social del trabajador 2026: <code>6,50 %</code> (contingencias comunes 4,70 + desempleo 1,55 + FP 0,10 + MEI 0,15), con tope en la base máxima de 61.214,40 €/año. IRPF: se restan cotizaciones, 2.000 € de gastos y la reducción por rendimientos del trabajo; se aplica la escala y se descuenta el mínimo personal (5.550 €) y por hijos. Incluye la deducción que deja exento el SMI. Es el impuesto anual estimado: la retención de tu nómina puede variar algo.',
+c(v){const x=irpf(v.B,v.h,v.ct),n=np(v.p);return{lab:`Sueldo neto al mes (${n} pagas)`,big:F2(x.net/n),st:[['Neto al año',F(x.net)],['IRPF al año',F(x.tax)],['Tipo efectivo IRPF',P(v.B?x.tax/v.B*100:0)],['Seguridad Social al año',F(x.s)]],br:brk(x)}}},
+{id:'irpf',t:'IRPF por tramos',d:'Cuánto IRPF pagas en un año, tramo a tramo, y cuál es tu tipo efectivo y marginal.',
+f:[['B','Salario bruto anual','€',30000,0,1e7,500],['h','Hijos a cargo','hijos',0,0,10,1],['ct','Tipo de contrato',CT,0]],
+how:'Escala general de referencia 2026 (estatal + autonómica): <code>19 %</code> hasta 12.450 €, <code>24 %</code> hasta 20.200 €, <code>30 %</code> hasta 35.200 €, <code>37 %</code> hasta 60.000 €, <code>45 %</code> hasta 300.000 € y <code>47 %</code> por encima. Cada tipo se aplica solo a la parte de renta de ese tramo. Cada comunidad tiene su propia mitad autonómica: en Madrid sale algo menos y en otras algo más.',
+c(v){const x=irpf(v.B,v.h,v.ct);return{lab:'IRPF anual estimado',big:F(x.tax),st:[['Tipo efectivo',P(v.B?x.tax/v.B*100:0)],['Tipo marginal',P(x.bl?x.mg:0)],['Base liquidable',F(x.bl)],['Mínimo personal y familiar',F(x.mpf)]],br:brk(x),
+tb:{h:['Tramo','Tipo','Base en el tramo','Cuota'],r:x.T.out.map(([a,b,p,part,q])=>[`${F(a)} – ${b==Infinity?'en adelante':F(b)}`,p+' %',F(part),F2(q)]).concat([['Menos mínimo personal y familiar','','',F2(-(x.T.r-x.cuota))],['Menos deducción rentas bajas','','',F2(-x.ded)],['IRPF total','','',F2(x.tax)]])}}}},
+{id:'bruto-anual',t:'De neto a bruto',d:'Qué salario bruto anual necesitas pedir para cobrar un neto concreto al mes.',
+f:[['N','Neto mensual que quieres','€',1800,0,1e6,50],['p','Número de pagas',PAGAS,1],['h','Hijos a cargo','hijos',0,0,10,1],['ct','Tipo de contrato',CT,0]],
+how:'Es la calculadora de sueldo neto al revés: busca por aproximaciones sucesivas el bruto cuyo neto anual, dividido entre tus pagas, da la cifra que pides. Útil para negociar una oferta, que en España casi siempre se expresa en bruto anual.',
+c(v){const n=np(v.p);let lo=0,hi=2e6;for(let k=0;k<70;k++){const m=(lo+hi)/2;irpf(m,v.h,v.ct).net<v.N*n?lo=m:hi=m}const x=irpf(hi,v.h,v.ct);
+return{lab:`Salario bruto anual necesario para cobrar ${F(v.N)} netos en ${n} pagas`,big:F(hi),st:[['Bruto por paga',F2(hi/n)],['IRPF al año',F(x.tax)],['Seguridad Social al año',F(x.s)]],br:brk(x)}}},
+{id:'horas-extra',t:'Horas extra',d:'Cuánto valen tus horas extra y cuánto te llega neto después de impuestos.',
+f:[['B','Salario bruto anual','€',24000,0,1e7,500],['ha','Horas anuales de jornada (convenio)','h',1780,100,3000,10],['hm','Horas extra al mes','h',8,0,200,1],['rc','Recargo de la hora extra','%',0,0,200,5],['h','Hijos a cargo','hijos',0,0,10,1]],
+how:'Valor de la hora ordinaria = <code>bruto anual / horas anuales</code>. Tu convenio fija el recargo; si no dice nada, la hora extra se paga como mínimo como una ordinaria o se compensa con descanso. Cotizan a la Seguridad Social y suman al IRPF, por eso el neto se calcula como la diferencia entre tu sueldo neto con y sin ellas. El máximo legal es de 80 horas extra al año.',
+c(v){const hr=v.B/v.ha,hx=hr*(1+v.rc/100),ex=hx*v.hm*12,a=irpf(v.B,v.h),b=irpf(v.B+ex,v.h),net=b.net-a.net;
+return{lab:'Pago bruto por horas extra al mes',big:F2(ex/12),st:[['Valor hora ordinaria',F2(hr)],['Valor hora extra',F2(hx)],['Neto al mes',F2(net/12)],['Horas extra al año (máx. legal 80)',v.hm*12+' h']],
+br:[{n:'Neto que cobras',c:'var(--a1)',v:net},{n:'IRPF',c:'var(--a3)',v:b.tax-a.tax},{n:'Seguridad Social',c:'var(--a2)',v:b.s-a.s}],brLab:'Reparto de las horas extra en un año'}}},
+{id:'finiquito',t:'Finiquito e indemnización',d:'Lo que te deben al dejar la empresa: días trabajados, pagas extra, vacaciones e indemnización.',
+f:[['B','Salario bruto anual','€',24000,0,1e7,500],['p','Pagas extra',['Prorrateadas (12 pagas)','Aparte (14 pagas)'],1],['dm','Días trabajados del último mes','días',15,0,31,1],['mx','Meses desde la última paga extra','meses',3,0,6,1],['dv','Días de vacaciones pendientes','días',10,0,60,1],['m','Motivo de salida',['Baja voluntaria','Fin de contrato temporal','Despido objetivo','Despido improcedente'],0],['an','Antigüedad','años',2,0,50,.5]],
+how:'Salario de los días trabajados = <code>salario mensual / 30 × días</code>. Pagas extra pendientes (si no están prorrateadas): la parte proporcional de cada paga semestral. Vacaciones = <code>bruto anual / 365 × días</code>. Indemnización por año trabajado: 12 días (fin de contrato temporal), 20 días con máximo 12 mensualidades (despido objetivo) o 33 días con máximo 24 mensualidades (despido improcedente). La baja voluntaria no tiene indemnización. La indemnización legal está exenta de IRPF; el resto tributa.',
+c(v){const n=np(v.p),dia=v.B/365,sal=v.B/n/30*v.dm,ext=v.p?v.B/14*v.mx/6:0,vac=dia*v.dv,dd=[0,12,20,33][v.m],cap=[0,1e9,360,720][v.m],ind=Math.min(dd*v.an,cap)*dia,tot=sal+ext+vac+ind;
+return{lab:'Total bruto a cobrar',big:F2(tot),st:[['Finiquito (sin indemnización)',F2(sal+ext+vac)],['Indemnización',F2(ind)],['Salario diario',F2(dia)]],
+br:[{n:'Días trabajados',c:'var(--a1)',v:sal},{n:'Pagas extra pendientes',c:'var(--a2)',v:ext},{n:'Vacaciones no disfrutadas',c:'var(--a4)',v:vac},{n:'Indemnización',c:'var(--a3)',v:ind}],brLab:'Desglose'}}},
+{id:'iva',t:'IVA',d:'Añade o quita el IVA a un precio con los tipos vigentes en España.',
+f:[['x','Importe','€',100,0,1e9,1],['t','Tipo de IVA',['21 % (general)','10 % (reducido)','4 % (superreducido)'],0],['m','Operación',['Añadir IVA al precio','Quitar IVA del precio'],0]],
+how:'Añadir: <code>total = base × (1 + tipo)</code>. Quitar: <code>base = total / (1 + tipo)</code>; ojo, no es restar el 21 % al total. Tipos: 21 % general, 10 % reducido (hostelería, transporte, algunos alimentos), 4 % superreducido (pan, leche, frutas, libros, medicamentos).',
+c(v){const r=[21,10,4][v.t]/100,base=v.m?v.x/(1+r):v.x,iva=base*r;return{lab:v.m?'Precio sin IVA (base imponible)':'Precio con IVA',big:F2(v.m?base:base+iva),st:[['Base imponible',F2(base)],['Cuota de IVA',F2(iva)],['Total con IVA',F2(base+iva)]],
+br:[{n:'Base imponible',c:'var(--a1)',v:base},{n:'IVA',c:'var(--a3)',v:iva}],brLab:'Desglose del precio'}}},
+{id:'interes-compuesto',t:'Interés compuesto',d:'Cuánto crece tu dinero si reinviertes los intereses y aportas cada mes.',
+f:[['ini','Capital inicial','€',10000,0,1e9,100],['mes','Aportación mensual','€',200,0,1e7,10],['r','Rentabilidad anual esperada','%',7,0,50,.1],['n','Años','años',20,1,60,1]],
+how:'Capitalización mensual: cada mes el saldo crece a <code>r/12</code> y se suma la aportación. Fórmula base: <code>C·(1+i)ⁿ + A·((1+i)ⁿ−1)/i</code>. Con un 7 % anual el dinero se duplica en unos 10 años: ahí está la «bola de nieve».',
+c(v){const g=grow(v.ini,v.mes,v.r,v.n);return{lab:`Capital final en ${v.n} años`,big:F(g.b),st:[['Total aportado',F(g.ap)],['Intereses generados',F(g.b-g.ap)],['Tu dinero se multiplica',(g.ap?g.b/g.ap:0).toLocaleString('es-ES',{maximumFractionDigits:2})+'×']],stack:1,s:[{n:'Aportado',c:'var(--a2)',v:g.a},{n:'Intereses',c:'var(--a1)',v:g.g}]}}},
+{id:'prestamo',t:'Préstamo e hipoteca',d:'Cuota mensual con el sistema francés (cuota fija) y cuánto pagas en intereses.',
+f:[['P','Importe del préstamo','€',150000,0,1e9,1000],['r','Interés anual (TIN)','%',3,0,30,.05],['n','Plazo','años',25,1,40,1]],
+how:'Sistema francés, el habitual en España: <code>cuota = P·i / (1−(1+i)^−N)</code>, con <code>i</code> = TIN/12 y <code>N</code> = meses. Al principio casi toda la cuota son intereses; al final, casi todo es capital. Amortizar pronto ahorra más.',
+c(v){const i=v.r/100/12,N=v.n*12,q=i?v.P*i/(1-(1+i)**-N):v.P/N;let b=v.P,it=0;const bal=[b],ci=[0];for(let y=1;y<=v.n;y++){for(let k=0;k<12;k++){const x=b*i;it+=x;b-=q-x}bal.push(Math.max(b,0));ci.push(it)}
+return{lab:'Cuota mensual',big:F2(q),st:[['Total intereses',F(it)],['Total a devolver',F(q*N)],['Número de cuotas',N]],s:[{n:'Capital pendiente',c:'var(--a1)',v:bal},{n:'Intereses pagados (acumulado)',c:'var(--ink)',v:ci,d:1}]}}},
+{id:'inflacion',t:'Inflación',d:'Lo que valdrá tu dinero en el futuro y cuánto necesitarás para comprar lo mismo.',
+f:[['x','Cantidad hoy','€',1000,0,1e9,10],['p','Inflación anual','%',3,0,50,.1],['n','Años','años',10,1,60,1]],
+how:'Valor real: <code>X / (1+π)ⁿ</code>. Coste futuro de lo mismo: <code>X · (1+π)ⁿ</code>. El objetivo del BCE es un 2 % anual; por eso el dinero quieto pierde valor cada año.',
+c(v){const k=1+v.p/100,r=[],m=[];for(let y=0;y<=v.n;y++){r.push(v.x/k**y);m.push(v.x*k**y)}return{lab:`Poder adquisitivo de ${F(v.x)} dentro de ${v.n} años`,big:F(r[v.n]),st:[['Necesitarás para comprar lo mismo',F(m[v.n])],['Pérdida de valor',P(v.x?(1-r[v.n]/v.x)*100:0)]],s:[{n:'Valor real de tu dinero',c:'var(--a1)',v:r},{n:'Coste de lo mismo',c:'var(--ink)',v:m,d:1}]}}},
+{id:'objetivo',t:'Objetivo de ahorro',d:'Cuánto tienes que ahorrar cada mes para llegar a una meta: entrada de un piso, coche, colchón…',
+f:[['meta','Meta','€',30000,0,1e9,500],['ini','Lo que ya tienes','€',2000,0,1e9,100],['r','Rentabilidad anual','%',3,0,50,.1],['n','Plazo','años',5,1,60,1]],
+how:'Se resuelve la aportación <code>A</code> de la fórmula del valor futuro: <code>A = (Meta − C·(1+i)ᴺ) · i / ((1+i)ᴺ−1)</code>, con <code>i</code> mensual. Con rentabilidad 0 es simplemente dividir lo que falta entre los meses.',
+c(v){const i=v.r/100/12,N=v.n*12,f=v.ini*(1+i)**N,need=Math.max(v.meta-f,0),q=i?need*i/((1+i)**N-1):need/N,g=grow(v.ini,q,v.r,v.n);
+return{lab:'Ahorro mensual necesario',big:F2(q),st:[['Aportarás en total',F(g.ap)],['Pondrá la rentabilidad',F(g.b-g.ap)],['Ahorro al año',F(q*12)]],stack:1,s:[{n:'Aportado',c:'var(--a2)',v:g.a},{n:'Intereses',c:'var(--a1)',v:g.g}]}}},
+{id:'rentabilidad',t:'Rentabilidad anual (CAGR)',d:'La rentabilidad anual compuesta real de una inversión entre dos fechas.',
+f:[['a','Valor inicial','€',5000,1,1e9,100],['b','Valor final','€',8000,0,1e9,100],['n','Años','años',4,1,60,1]],
+how:'<code>CAGR = (final / inicial)^(1/años) − 1</code>. Es la rentabilidad constante que habría producido el mismo resultado. La regla del 72 estima los años para duplicar: <code>72 / rentabilidad</code>.',
+c(v){const g=(v.b/v.a)**(1/v.n)-1,s=[];for(let y=0;y<=v.n;y++)s.push(v.a*(1+g)**y);return{lab:'Rentabilidad anual compuesta',big:P(g*100),st:[['Ganancia total',F(v.b-v.a)],['Rentabilidad total',P((v.b/v.a-1)*100)],['Años para duplicar',g>0?(72/(g*100)).toLocaleString('es-ES',{maximumFractionDigits:1})+' años':'—']],s:[{n:'Valor de la inversión',c:'var(--a1)',v:s}]}}},
+{id:'independencia',t:'Independencia financiera',d:'Cuándo podrías vivir de tus inversiones según la regla del 4 % (movimiento FIRE).',
+f:[['g','Gastos mensuales','€',1800,0,1e7,50],['pat','Patrimonio invertido hoy','€',15000,0,1e9,500],['mes','Inversión mensual','€',600,0,1e7,50],['r','Rentabilidad anual','%',6,0,30,.1],['w','Tasa de retiro anual','%',4,1,10,.1]],
+how:'Tu cifra objetivo es <code>gastos anuales / tasa de retiro</code>: con un 4 %, 25 veces lo que gastas al año. Se simula mes a mes hasta alcanzarla (máximo 60 años). Usa una rentabilidad descontando inflación para verlo en euros de hoy.',
+c(v){const goal=v.g*12/(v.w/100),m=v.r/100/12;let b=v.pat,mo=0;const s=[b];while(b<goal&&mo<720){b=b*(1+m)+v.mes;mo++;if(mo%12==0)s.push(b)}if(mo%12)s.push(b);const n=s.length-1,ok=b>=goal;
+return{lab:ok?'Tiempo hasta la independencia financiera':'No se alcanza en 60 años con estos datos',big:ok?(mo/12).toLocaleString('es-ES',{maximumFractionDigits:1})+' años':'—',st:[['Cifra objetivo',F(goal)],['Renta mensual sostenible',F(goal*v.w/100/12)],['Patrimonio al llegar',F(b)]],s:[{n:'Patrimonio',c:'var(--a1)',v:s},{n:'Objetivo',c:'var(--ink)',v:s.map(()=>goal),d:1}]}}}
+];
+
+// ---- Categorías ----
+const ICO={trabajo:'<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/>',
+impuestos:'<path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="m9 14 6-6"/><circle cx="9.5" cy="8.5" r="1"/><circle cx="14.5" cy="13.5" r="1"/>',
+ahorro:'<path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/>',
+vivienda:'<path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/>',
+otras:'<rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/>'};
+const CAT={trabajo:'Sueldo y trabajo',impuestos:'Impuestos',ahorro:'Ahorro e inversión',vivienda:'Préstamos y vivienda',otras:'Más calculadoras'};
+const CATOF={'sueldo-neto':'trabajo','bruto-anual':'trabajo','horas-extra':'trabajo',finiquito:'trabajo',irpf:'impuestos',iva:'impuestos','interes-compuesto':'ahorro',objetivo:'ahorro',rentabilidad:'ahorro',independencia:'ahorro',inflacion:'ahorro',prestamo:'vivienda'};
+const catOf=c=>CATOF[c.id]||(c.def&&CAT[c.def.cat]?c.def.cat:'otras');
+const icon=k=>`<span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true">${ICO[k]}</svg></span>`;
+// ---- Gráfico extra: cómo cambia según el bruto ----
+const RANGE=Array.from({length:45},(_,i)=>12000+i*2000);
+const exNeto=(v,B)=>{const n=np(v.p);return{t:'Tu sueldo neto según el salario bruto',s:`Neto al mes en ${n} pagas para cada salario bruto anual, con tu situación. El punto naranja eres tú.`,
+ xs:RANGE,fx:x=>FC(x),series:[{n:'Neto al mes',c:'var(--a1)',v:RANGE.map(x=>irpf(x,v.h,v.ct).net/n)}],fy:v=>FC(v),cur:B,
+ tip:i=>{const x=RANGE[i],r=irpf(x,v.h,v.ct);return[`Bruto ${F(x)}`,`Neto ${F(r.net/n)} al mes`,`IRPF efectivo ${P(r.tax/x*100)}`]}}};
+BASE.find(c=>c.id=='sueldo-neto').ex=v=>exNeto(v,v.B);
+BASE.find(c=>c.id=='irpf').ex=v=>({t:'Tu tipo efectivo de IRPF según el salario',s:'Qué porcentaje de tu sueldo bruto se va en IRPF. Sube poco a poco porque cada tramo solo grava su parte.',
+ xs:RANGE,fx:x=>FC(x),series:[{n:'Tipo efectivo',c:'var(--a1)',v:RANGE.map(x=>irpf(x,v.h,v.ct).tax/x*100)}],fy:y=>Math.round(y)+' %',cur:v.B,
+ tip:i=>{const x=RANGE[i],r=irpf(x,v.h,v.ct);return[`Bruto ${F(x)}`,`IRPF ${F(r.tax)} al año`,`Tipo efectivo ${P(r.tax/x*100)} · marginal ${r.mg} %`]}});
+BASE.find(c=>c.id=='bruto-anual').ex=v=>{const n=np(v.p);let lo=0,hi=2e6;for(let k=0;k<70;k++){const m=(lo+hi)/2;irpf(m,v.h,v.ct).net<v.N*n?lo=m:hi=m}return exNeto(v,hi)};
+
+// ================= FÁBRICA =================
+// Mini-lenguaje de fórmulas seguro (sin eval): + - * / ^ %, comparaciones, && ||, c ? a : b, funciones
+const FN={min:Math.min,max:Math.max,round:(x,d=0)=>Math.round(x*10**d)/10**d,abs:Math.abs,sqrt:Math.sqrt,ln:Math.log,log10:Math.log10,exp:Math.exp,pow:Math.pow,floor:Math.floor,ceil:Math.ceil,si:(c,a,b)=>c?a:b};
+const BP={'||':1,'&&':2,'==':3,'!=':3,'<':4,'>':4,'<=':4,'>=':4,'+':5,'-':5,'*':6,'/':6,'%':6,'^':8};
+const OP={'||':(a,b)=>+(a||b),'&&':(a,b)=>+(a&&b),'==':(a,b)=>+(a==b),'!=':(a,b)=>+(a!=b),'<':(a,b)=>+(a<b),'>':(a,b)=>+(a>b),'<=':(a,b)=>+(a<=b),'>=':(a,b)=>+(a>=b),'+':(a,b)=>a+b,'-':(a,b)=>a-b,'*':(a,b)=>a*b,'/':(a,b)=>a/b,'%':(a,b)=>a%b,'^':(a,b)=>a**b};
+function compile(src){
+ src=String(src??'');const T=[],re=/\s*(\d+(?:\.\d+)?(?:e[+-]?\d+)?|[A-Za-z_]\w*|<=|>=|==|!=|&&|\|\||[-+*/^%(),<>!?:])/y;let i=0;
+ while(i<src.length){if(/^\s*$/.test(src.slice(i)))break;re.lastIndex=i;const m=re.exec(src);if(!m)throw Error('símbolo no válido cerca de «'+src.slice(i,i+10).trim()+'»');T.push(m[1]);i=re.lastIndex}
+ let p=0;const pk=()=>T[p],nx=()=>T[p++];
+ const prim=()=>{const t=nx();if(t==null)throw Error('fórmula incompleta');
+  if(/^\d/.test(t)){const n=+t;return()=>n}
+  if(t=='('){const e=ex(0);if(nx()!=')')throw Error('falta «)»');return e}
+  if(t=='-'){const e=ex(7);return s=>-e(s)}
+  if(t=='!'){const e=ex(7);return s=>+!e(s)}
+  if(/^[A-Za-z_]/.test(t)){
+   if(pk()=='('){nx();const f=FN[t];if(!f)throw Error('función desconocida: '+t);const a=[];if(pk()!=')'){a.push(ex(0));while(pk()==','){nx();a.push(ex(0))}}if(nx()!=')')throw Error('falta «)»');return s=>f(...a.map(g=>g(s)))}
+   if(t=='pi')return()=>Math.PI;return s=>{if(!Object.hasOwn(s,t))throw Error('variable desconocida: '+t);return s[t]}}
+  throw Error('símbolo inesperado: '+t)};
+ const ex=min=>{let l=prim();for(;;){const op=pk();
+  if(op=='?'&&min==0){nx();const a=ex(0);if(nx()!=':')throw Error('falta «:»');const b=ex(0),c=l;l=s=>c(s)?a(s):b(s);continue}
+  const bp=BP[op];if(bp==null||bp<min)break;nx();const r=ex(op=='^'?bp:bp+1),L=l,f=OP[op];l=s=>f(L(s),r(s))}return l};
+ const e=ex(0);if(p<T.length)throw Error('sobra «'+T[p]+'»');return e;
+}
+const FMT={eur:F,eur2:F2,pct:x=>P(x),num:x=>x.toLocaleString('es-ES',{maximumFractionDigits:2}),anos:x=>x>0?x.toLocaleString('es-ES',{maximumFractionDigits:1})+' años':'—',meses:x=>x>0?x.toLocaleString('es-ES',{maximumFractionDigits:1})+' meses':'—'};
+const COLS=['var(--a1)','var(--a3)','var(--a2)','var(--a4)'];
+const txt=(x,n=160)=>String(x??'').slice(0,n);
+const slug=x=>txt(x,60).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'calc';
+function build(def){
+ if(!def||typeof def!='object')throw Error('la definición no es un objeto');
+ const f=(def.f||[]).slice(0,10).map(x=>{const k=String(x.k||'');if(!/^[a-z_]\w{0,20}$/i.test(k))throw Error('clave de campo no válida: '+k);
+  const u=Array.isArray(x.u)?x.u.slice(0,8).map(o=>txt(o,60)):txt(x.u,12);const n=(v,d)=>isFinite(+v)?+v:d;
+  return[k,txt(x.l,80),u,n(x.d,0),n(x.min,Array.isArray(u)?0:-1e12),n(x.max,Array.isArray(u)?u.length-1:1e12),n(x.step,1)]});
+ if(!f.length)throw Error('falta al menos un campo');
+ const o=(def.o||[]).slice(0,10).map(x=>{const k=String(x.k||'');if(!/^[a-z_]\w{0,20}$/i.test(k))throw Error('clave de resultado no válida: '+k);
+  let fn;try{fn=compile(x.e)}catch(e){throw Error(`en «${k}»: ${e.message}`)}return{k,l:txt(x.l,80),fn,fmt:FMT[x.fmt]?x.fmt:'num',bar:!!x.bar,h:!!x.oculto}});
+ if(!o.some(x=>!x.h))throw Error('falta al menos un resultado visible');
+ const c={id:'c-'+slug(def.id||def.t),t:txt(def.t,60)||'Sin título',d:txt(def.d,240),how:txt(def.how,900),custom:1,def,f,
+ c(v){const sc={...v},res=[];for(const x of o){let y=x.fn(sc);if(typeof y!='number'||!isFinite(y))y=NaN;sc[x.k]=y;res.push([x,y])}
+  const fm=(x,y)=>isNaN(y)?'—':FMT[x.fmt](y),vis=res.filter(([x])=>!x.h),bars=res.filter(([x])=>x.bar);
+  return{lab:vis[0][0].l,big:fm(...vis[0]),st:vis.slice(1,5).map(([x,y])=>[x.l,fm(x,y)]),br:bars.length>1?bars.map(([x,y],i)=>({n:x.l,c:COLS[i%4],v:y||0})):null,brLab:txt(def.barras,80)||'Desglose',
+   tb:{h:['Concepto','Valor'],r:res.map(([x,y])=>[x.l,fm(x,y)])},tbLab:'Ver todos los resultados'}}};
+ c.c(Object.fromEntries(f.map(x=>[x[0],x[3]])));return c;
+}
+const EJEMPLO={id:'alquiler',t:'Rentabilidad de un piso en alquiler',d:'Qué rentabilidad bruta y neta te deja comprar un piso para alquilarlo.',
+how:'Inversión total = precio + gastos de compra (impuestos, notaría, registro). Rentabilidad bruta = alquiler anual / inversión. Rentabilidad neta = (alquiler cobrado − gastos anuales) / inversión. No incluye hipoteca ni IRPF.',
+f:[{k:'precio',l:'Precio de compra',u:'€',d:150000,min:0,max:1e8,step:1000},{k:'compra',l:'Gastos de compra e impuestos',u:'%',d:10,min:0,max:30,step:.5},{k:'renta',l:'Alquiler mensual',u:'€',d:850,min:0,max:1e6,step:10},{k:'gastos',l:'Gastos anuales (IBI, comunidad, seguro)',u:'€',d:1500,min:0,max:1e6,step:50},{k:'vacio',l:'Meses vacío al año',u:'meses',d:1,min:0,max:12,step:1}],
+o:[{k:'inv',l:'Inversión total',e:'precio*(1+compra/100)',fmt:'eur',oculto:true},{k:'cobro',l:'Alquiler cobrado al año',e:'renta*(12-vacio)',fmt:'eur',oculto:true},
+{k:'neta',l:'Rentabilidad neta',e:'(cobro-gastos)/inv*100',fmt:'pct'},{k:'bruta',l:'Rentabilidad bruta',e:'renta*12/inv*100',fmt:'pct'},{k:'benef',l:'Beneficio anual',e:'cobro-gastos',fmt:'eur',bar:true},{k:'rec',l:'Años para recuperar la inversión',e:'cobro>gastos ? inv/(cobro-gastos) : 0',fmt:'anos'},
+{k:'gas',l:'Gastos',e:'gastos',fmt:'eur',bar:true,oculto:true},{k:'per',l:'Renta perdida por meses vacíos',e:'renta*vacio',fmt:'eur',bar:true,oculto:true}],barras:'Reparto del alquiler anual potencial'};
+
+const STATIC=!!document.documentElement.dataset.static,PAGE=document.documentElement.dataset.page||'';
+const href=id=>STATIC?(id=='sueldo-neto'&&!PAGE?'/':'/'+id.replace(/^c-/,'')+'/'):'#'+id;
+let st={};try{st=JSON.parse(localStorage.getItem('cc-v')||'{}')}catch(e){}
+let cur,R,C=BASE.slice(),shared=[],local=[],db=null,sample=null,draft=build(EJEMPLO);
+if(STATIC){try{shared=JSON.parse(document.getElementById('extra')?.textContent||'[]')}catch(e){}}else{try{local=JSON.parse(localStorage.getItem('cc-custom')||'[]')}catch(e){}}
+const saveLocal=()=>{try{localStorage.setItem('cc-custom',JSON.stringify(local))}catch(e){}};
+function rebuild(){
+ const seen=new Set(),out=[];
+ for(const d of shared.concat(local)){try{const c=build(d);if(!seen.has(c.id)&&!BASE.some(b=>b.id==c.id)){seen.add(c.id);c.shared=shared.includes(d);out.push(c)}}catch(e){}}
+ C=BASE.concat(out);
+ $('#ncalc').textContent=C.length+' calculadoras';$('#fablink').hidden=STATIC;
+ $('#cgrid').innerHTML=Object.keys(CAT).map(k=>{const l=C.filter(c=>catOf(c)==k);return l.length?`<div class="cc" id="cat-${k}"><h3>${icon(k)}${CAT[k]}</h3>${l.map(c=>`<a href="${href(c.id)}">${ESC(c.t)}</a>`).join('')}</div>`:''}).join('');
+ $('#mine').innerHTML=out.length?out.map(c=>`<li><a href="#${c.id}">${ESC(c.t)}</a><span>${c.shared?'en la web':'solo en este navegador'}</span><button class="btn sm" data-ed="${c.id}">Editar</button><button class="btn sm" data-del="${c.id}">Borrar</button></li>`).join(''):'<li class="mut">Aún no has guardado ninguna.</li>';
+ mark();
+}
+function mark(){}
+function show(id){
+ const fab=id=='fabrica';$('#fab').hidden=!fab;
+ cur=fab?draft:(C.find(c=>c.id==id)||C[0]);mark();
+ if(fab)$('#js').value=JSON.stringify(draft.def,null,1);
+ $('#t').textContent=cur.t;$('#d').textContent=cur.d;
+ const home=!fab&&(STATIC?!PAGE:!id);$('#hero').hidden=!home;$('#cats').hidden=!home;
+ const k=catOf(cur),hm=STATIC?'/':'#';
+ $('#crumbs').innerHTML=fab?'<a href="'+hm+'">Inicio</a><span>›</span><span>Fábrica</span>':`<a href="${hm}">Inicio</a><span>›</span><a href="${STATIC?'/#cat-'+k:'#'}">${CAT[k]}</a><span>›</span><span>${ESC(cur.t)}</span>`;
+ const rel=C.filter(c=>c!==cur&&catOf(c)==k).concat(C.filter(c=>c!==cur&&catOf(c)!=k)).slice(0,4);
+ $('#rel').innerHTML=rel.map(c=>`<a href="${href(c.id)}"><b>${ESC(c.t)}</b><span>${ESC(c.d)}</span></a>`).join('');
+ if(cur.custom)$('#how').textContent=cur.how||'';else $('#how').innerHTML=cur.how;
+ const sv=st[cur.id]||{};
+ $('#fields').innerHTML=cur.f.map(([k,l,u,d,mn,mx,sp])=>{const val=sv[k]??d;return Array.isArray(u)
+  ?`<label class="fl"><span>${ESC(l)}</span><span class="inp"><select id="i-${k}">${u.map((o,i)=>`<option value="${i}"${i==val?' selected':''}>${ESC(o)}</option>`).join('')}</select></span></label>`
+  :`<label class="fl"><span>${ESC(l)}</span><span class="inp"><input id="i-${k}" type="number" inputmode="decimal" min="${mn}" max="${mx}" step="${sp}" value="${ESC(val)}"><em>${ESC(u)}</em></span></label>`}).join('');
+ calc();
+}
+function calc(){
+ const v={};
+ cur.f.forEach(([k,,u,d,mn,mx])=>{const el=$('#i-'+k);if(Array.isArray(u)){v[k]=+el.value||0;return}let x=parseFloat(el.value);if(!isFinite(x))x=d;x=Math.min(Math.max(x,mn),mx);if(u=='años'&&cur.id!='finiquito')x=Math.round(x);v[k]=x});
+ st[cur.id]=v;try{localStorage.setItem('cc-v',JSON.stringify(st))}catch(e){}
+ try{R=cur.c(v)}catch(e){R={lab:'Error en la fórmula',big:'—',st:[[e.message,'']],tb:{h:['',''],r:[]}}}
+ $('#lab').textContent=R.lab;$('#big').textContent=R.big;
+ $('#stats').innerHTML=R.st.map(([a,b])=>`<div><b>${ESC(b)}</b><span>${ESC(a)}</span></div>`).join('');
+ const isB=!!R.br,isS=!!R.s;$('#bars').hidden=!isB;$('.fig').hidden=!isS;$('#xl').hidden=!isS;
+ if(!isS){
+  $('#leg').innerHTML=isB?`<span>${ESC(R.brLab||'Reparto de tu salario bruto anual')}</span>`:'';
+  if(isB){const tot=R.br.reduce((a,x)=>a+Math.max(x.v,0),0)||1,pc=x=>Math.max(x.v,0)/tot*100;
+   $('#bars').innerHTML=`<div class="sbar">${R.br.map(x=>`<i style="width:${pc(x)}%;background:${x.c}"></i>`).join('')}</div>`+
+    R.br.map(x=>`<div class="row"><span><i style="background:${x.c}"></i>${ESC(x.n)}</span><b>${F2(x.v)}</b><em>${P(pc(x))}</em></div>`).join('')}
+  const tb=R.tb||{h:['Concepto','Importe'],r:R.br.map(x=>[x.n,F2(x.v)])};
+  $('#dsum').textContent=R.tbLab||(R.tb?'Ver cálculo por tramos':'Ver desglose');
+  $('#tab').innerHTML=`<thead><tr>${tb.h.map(h=>`<th>${ESC(h)}</th>`).join('')}</tr></thead><tbody>${tb.r.map(r=>`<tr>${r.map(c=>`<td>${ESC(c)}</td>`).join('')}</tr>`).join('')}</tbody>`;
+  drawEx(v);return;
+ }
+ $('#dsum').textContent='Ver tabla año a año';
+ $('#leg').innerHTML=R.s.map(x=>`<span><i class="${x.d?'d':''}" style="${x.d?'':'background:'+x.c}"></i>${x.n}</span>`).join('');
+ const n=R.s[0].v.length;
+ $('#tab').innerHTML=`<thead><tr><th>Año</th>${R.s.map(x=>`<th>${x.n}</th>`).join('')}${R.stack?'<th>Total</th>':''}</tr></thead><tbody>`+
+  Array.from({length:n},(_,i)=>`<tr><td>${i}</td>${R.s.map(x=>`<td>${F(x.v[i])}</td>`).join('')}${R.stack?`<td>${F(R.s.reduce((a,x)=>a+x.v[i],0))}</td>`:''}</tr>`).join('')+'</tbody>';
+ draw();drawEx(v);
+}
+const nice=m=>{if(!(m>0))return 1;const p=10**Math.floor(Math.log10(m)),k=m/p;return(k<=1?1:k<=2?2:k<=2.5?2.5:k<=5?5:10)*p};
+// ---- Gráficos con tooltip ----
+const P1={svg:$('#ch'),tip:$('#tip1'),sp:null},P2={svg:$('#ch2'),tip:$('#tip2'),sp:null};
+function plot(P){
+ const s=P.svg,sp=P.sp,W=s.clientWidth,H=s.clientHeight;if(!sp||!W||!H)return;
+ const L=W<520?52:68,Rm=14,T=12,B=28,n=sp.xs.length-1;
+ let mx=0;if(sp.stack){for(let i=0;i<=n;i++)mx=Math.max(mx,sp.series.reduce((a,x)=>a+x.v[i],0))}else sp.series.forEach(x=>x.v.forEach(y=>{mx=Math.max(mx,y)}));
+ const st=nice(mx/4),nt=Math.max(1,Math.ceil(mx/st-1e-9));mx=st*nt;const X=i=>L+(W-L-Rm)*(n?i/n:0),Y=v=>T+(H-T-B)*(1-Math.max(v,0)/mx);P.X=X;P.Y=Y;P.L=L;P.Rm=Rm;P.n=n;P.W=W;P.T=T;P.B=B;P.H=H;
+ let o='';
+ for(let k=0;k<=nt;k++){const y=Y(st*k);o+=`<line class="gr" x1="${L}" x2="${W-Rm}" y1="${y}" y2="${y}"/><text class="tk" x="${L-8}" y="${y+4}" text-anchor="end">${ESC(sp.fy(st*k))}</text>`}
+ const stp=Math.max(1,Math.ceil(n/(W<520?4:7)));
+ for(let i=0;i<=n;i+=stp)o+=`<text class="tk" x="${X(i)}" y="${H-8}" text-anchor="middle">${ESC(sp.fx(sp.xs[i]))}</text>`;
+ if(sp.stack){let base=Array(n+1).fill(0);sp.series.forEach(x=>{const top=base.map((b,i)=>b+x.v[i]);const pts=top.map((v,i)=>`${X(i)},${Y(v)}`).concat(base.map((v,i)=>`${X(i)},${Y(v)}`).reverse()).join(' ');o+=`<polygon points="${pts}" style="fill:${x.c}"/>`;base=top})}
+ else sp.series.forEach((x,j)=>{const pts=x.v.map((v,i)=>`${X(i)},${Y(v)}`).join(' ');if(!j)o+=`<polygon points="${X(0)},${Y(0)} ${pts} ${X(n)},${Y(0)}" style="fill:${x.c};opacity:.14"/>`;o+=`<polyline points="${pts}" style="fill:none;stroke:${x.c};stroke-width:2.5;stroke-linejoin:round${x.d?';stroke-dasharray:6 5':''}"/>`});
+ if(sp.cur!=null&&n){const xs=sp.xs,c=Math.min(Math.max(sp.cur,xs[0]),xs[n]);let i=0;while(i<n-1&&xs[i+1]<c)i++;const f=(c-xs[i])/((xs[i+1]-xs[i])||1),fi=i+f,v=sp.series[0].v,yv=v[i]+(v[i+1]-v[i])*f,cx=X(fi),cy=Y(yv);
+  o+=`<line x1="${cx}" x2="${cx}" y1="${cy}" y2="${H-B}" style="stroke:var(--a1);stroke-dasharray:3 4"/><circle cx="${cx}" cy="${cy}" r="7" style="fill:var(--a1);stroke:var(--bg);stroke-width:3"/>`}
+ o+=`<line class="hv" x1="0" x2="0" y1="${T}" y2="${H-B}" style="stroke:var(--mut);opacity:0"/>`;
+ s.innerHTML=o;
+}
+function hover(P,e){
+ if(!P.sp||!P.X)return;const r=P.svg.getBoundingClientRect(),px=e.clientX-r.left,i=Math.round((px-P.L)/(P.W-P.L-P.Rm)*P.n);
+ const ln=P.svg.querySelector('.hv');if(i<0||i>P.n){leave(P);return}
+ const x=P.X(i);ln.setAttribute('x1',x);ln.setAttribute('x2',x);ln.style.opacity=.6;
+ const sp=P.sp,lines=sp.tip?sp.tip(i):[sp.fx(sp.xs[i])].concat(sp.series.map(z=>`<i style="background:${z.c}"></i>${ESC(z.n)}: ${ESC(sp.fv?sp.fv(z.v[i]):F(z.v[i]))}`));
+ P.tip.innerHTML=lines.map((l,j)=>j?`<div>${sp.tip?ESC(l):l}</div>`:`<b>${ESC(l)}</b>`).join('');P.tip.hidden=false;
+ const tw=P.tip.offsetWidth,left=x+14+tw>P.W?x-14-tw:x+14;P.tip.style.left=Math.max(0,left)+'px';P.tip.style.top=Math.max(0,e.clientY-r.top-40)+'px';
+}
+function leave(P){P.tip.hidden=true;const ln=P.svg.querySelector('.hv');if(ln)ln.style.opacity=0}
+for(const P of [P1,P2]){P.svg.addEventListener('pointermove',e=>hover(P,e));P.svg.addEventListener('pointerleave',()=>leave(P));new ResizeObserver(()=>plot(P)).observe(P.svg)}
+function draw(){P1.sp=R&&R.s?{xs:R.s[0].v.map((_,i)=>i),series:R.s,stack:R.stack,fx:i=>i,fy:FC,tip:null,fv:F,cur:null}:null;if(P1.sp){const fx0=P1.sp.fx;P1.sp.fx=i=>i;P1.sp.tip=i=>[`Año ${i}`].concat(R.s.map(z=>`${z.n}: ${F(z.v[i])}`)).concat(R.stack?[`Total: ${F(R.s.reduce((a,z)=>a+z.v[i],0))}`]:[])}plot(P1)}
+function drawEx(v){const ex=cur.ex?cur.ex(v):null;$('#exb').hidden=!ex;if(!ex){P2.sp=null;return}$('#ext').textContent=ex.t;$('#exs').textContent=ex.s;P2.sp=ex;plot(P2)}
+
+$('#form').addEventListener('input',calc);$('#form').addEventListener('change',calc);
+$('#form').addEventListener('submit',e=>e.preventDefault());
+$('#reset').addEventListener('click',()=>{delete st[cur.id];show(location.hash.slice(1))});
+
+// ---- buscador ----
+const norm=x=>String(x).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+const sq=$('#sq'),sr=$('#sr');let hits=[],sel=0;
+function srch(){const q=norm(sq.value.trim());if(!q){sr.hidden=true;return}
+ hits=C.filter(c=>norm(c.t+' '+c.d+' '+CAT[catOf(c)]).includes(q)).slice(0,8);sel=0;
+ sr.innerHTML=hits.length?hits.map((c,i)=>`<li><a href="${href(c.id)}"${i?'':' class="on"'}>${ESC(c.t)}<span>${ESC(CAT[catOf(c)])}</span></a></li>`).join(''):'<li class="no">Sin resultados. Prueba con «sueldo», «IRPF» o «hipoteca».</li>';sr.hidden=false}
+sq.addEventListener('input',srch);sq.addEventListener('focus',srch);
+sq.addEventListener('keydown',e=>{if(sr.hidden||!hits.length)return;if(e.key=='ArrowDown'||e.key=='ArrowUp'){e.preventDefault();sel=(sel+(e.key=='ArrowDown'?1:hits.length-1))%hits.length;sr.querySelectorAll('a').forEach((a,i)=>a.classList.toggle('on',i==sel))}
+ if(e.key=='Enter'){e.preventDefault();location.href=href(hits[sel].id);sr.hidden=true;sq.blur()}if(e.key=='Escape'){sr.hidden=true}});
+document.addEventListener('click',e=>{if(!e.target.closest('.srch'))sr.hidden=true});
+sr.addEventListener('click',()=>{sr.hidden=true;sq.value=''});
+$('#share').addEventListener('click',async()=>{const u=location.href;try{await navigator.clipboard.writeText(u);$('#shs').textContent='Enlace copiado'}catch(e){$('#shs').textContent=u}});
+
+// ---- acciones de la fábrica ----
+const say=(m,bad)=>{const e=$('#gst');e.textContent=m;e.className=bad?'bad':''};
+function setDraft(def,msg){draft=build(def);st[draft.id]=undefined;show('fabrica');if(msg)say(msg)}
+$('#apply').addEventListener('click',()=>{try{setDraft(JSON.parse($('#js').value),'Cambios aplicados. Pruébala abajo.')}catch(e){say('No se puede aplicar: '+e.message,1)}});
+$('#save').addEventListener('click',async()=>{const def={...draft.def,id:draft.id.slice(2)},id=draft.id;
+ if(db){try{await db.collection('calcs').doc(id).set({json:JSON.stringify(def),t:Date.now()});say('Guardada en la web: ya aparece como pestaña para cualquiera que abra la página.');return}catch(e){}}
+ local=local.filter(d=>'c-'+slug(d.id||d.t)!=id).concat([def]);saveLocal();rebuild();say('Guardada en este navegador. Ya tiene su pestaña.')});
+$('#mine').addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;const id=b.dataset.ed||b.dataset.del,c=C.find(x=>x.id==id);if(!c)return;
+ if(b.dataset.ed){draft=c;location.hash='fabrica';show('fabrica');say('Editando «'+c.t+'». Guarda para actualizarla.');return}
+ if(c.shared&&db){try{await db.collection('calcs').doc(id).delete();say('Borrada de la web.')}catch(err){say('Solo el dueño de la página puede borrarla.',1)}}
+ local=local.filter(d=>'c-'+slug(d.id||d.t)!=id);saveLocal();rebuild();if(!c.shared)say('Borrada.')});
+document.querySelectorAll('.chips button').forEach(b=>b.addEventListener('click',()=>{$('#q').value=b.textContent;$('#q').focus()}));
+const PROMPT=q=>`Eres el motor de una web española de calculadoras financieras y laborales. Diseña UNA calculadora para esta petición: «${q}».
+Devuelve SOLO un objeto JSON, sin texto alrededor, con esta forma:
+{"id":"slug-corto","t":"Título corto","d":"Una frase sobre qué calcula","how":"Explicación de las fórmulas en texto plano, 2-4 frases; cita las cifras legales de España que uses y su año",
+"f":[{"k":"clave","l":"Etiqueta","u":"€","d":1000,"min":0,"max":1000000,"step":10}],
+"o":[{"k":"clave","l":"Etiqueta","e":"fórmula","fmt":"eur"}],"barras":"Título del desglose","cat":"trabajo"}
+Reglas:
+- "f": de 2 a 8 campos. "u" es la unidad corta (€, %, años, meses, h, días...) o, para elegir entre opciones, una lista de textos: entonces el campo vale 0, 1, 2... según la opción.
+- Los porcentajes se introducen como número (7 significa 7 %): divide entre 100 en la fórmula.
+- "o": de 2 a 8 resultados, evaluados en orden; cada fórmula puede usar las claves de los campos y de los resultados anteriores.
+- Sintaxis de fórmulas: números con punto decimal, + - * / ^ (potencia) %, paréntesis, < > <= >= == !=, && ||, condición ? a : b, y las funciones min, max, round(x, decimales), abs, sqrt, ln, log10, exp, pow, floor, ceil, si(cond, a, b). Nada más: sin JavaScript, sin bucles. Para tramos usa min/max o ?:.
+- "fmt": eur (euros sin decimales), eur2 (con céntimos), pct (el valor ya en %), num, anos o meses.
+- El primer resultado no oculto es el resultado principal grande. Los 4 siguientes visibles se muestran debajo.
+- "oculto": true para pasos intermedios. "bar": true en 2 a 4 resultados en euros que sumen un total con sentido, para dibujar un desglose; si no tiene sentido, no pongas ninguno.
+- "cat": la categoría: trabajo (sueldo, nómina, empleo), impuestos, ahorro (ahorro e inversión), vivienda (préstamos, hipoteca, alquiler) u otras.
+- Valores por defecto realistas para España en 2026. Claves en minúsculas, sin acentos ni espacios. Todo en español de España.`;
+$('#go').addEventListener('click',async()=>{const q=$('#q').value.trim();if(!q){say('Escribe primero qué calculadora quieres.',1);return}if(!sample)return;
+ const btn=$('#go');btn.disabled=true;say('Diseñando la calculadora…');
+ try{let def=await sample.json(PROMPT(q),{modelTier:'default'}),err='';
+  try{setDraft(def)}catch(e){err=e.message}
+  if(err){say('Corrigiendo un error en las fórmulas…');def=await sample.json(PROMPT(q)+`\n\nUn intento anterior falló con este error: «${err}». Este era el JSON: ${JSON.stringify(def).slice(0,4000)}\nDevuelve el JSON corregido completo.`,{modelTier:'default'});setDraft(def)}
+  say('Lista. Pruébala abajo, ajústala si hace falta y pulsa «Guardar en la web».')}
+ catch(e){say(e.code=='rate_limited'?'Demasiadas peticiones seguidas; espera un momento.':e.code=='not_granted'?'Sin permiso para usar Claude desde esta página.':'No he podido crearla: '+(e.message||'error'),1)}
+ btn.disabled=false});
+
+// ---- capacidades (solo dentro de Claude; fuera funciona en modo local) ----
+rebuild();
+if(STATIC){show(C.some(c=>c.id==PAGE)?PAGE:C.some(c=>c.id=='c-'+PAGE)?'c-'+PAGE:'sueldo-neto')}
+else{$('#home').href='#';addEventListener('hashchange',()=>{show(location.hash.slice(1));scrollTo(0,0)});show(location.hash.slice(1))}
+if(!STATIC&&window.claude&&claude.use){
+ claude.use('sample').then(x=>{sample=x;$('#gen').hidden=!x;$('#noai').hidden=!!x}).catch(()=>{});
+ claude.use('db').then(d=>{if(!d)return;db=d;const tm=setTimeout(()=>{},10000);
+  d.collection('calcs').onSnapshot(snap=>{clearTimeout(tm);shared=snap.docs.map(x=>{try{return JSON.parse(x.data().json)}catch(e){return null}}).filter(Boolean);rebuild();if(!$('#fab').hidden||!cur.custom)return;const id=location.hash.slice(1);if(C.some(c=>c.id==id))show(id)},()=>clearTimeout(tm))}).catch(()=>{});
+}
+}
+</script>
+</body></html>
