@@ -41,7 +41,7 @@ function page(p, home) {
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${url}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="${BRAND}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${url}"><meta property="og:locale" content="es_ES">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest">
 <meta property="og:image" content="${DOM}/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#0b0b0c">
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>`;
   const list = pages.map(q => `<li><a href="/${q.path}/"${q.id == p.id && !home ? ' aria-current="page"' : ''}>${esc(q.title.replace(/^Calculadora (de |del )?/i, '').replace(/^./, c => c.toUpperCase()))}</a></li>`).join('');
@@ -51,6 +51,7 @@ function page(p, home) {
   return tpl
     .replace(/<title>[\s\S]*?<\/title>\s*<meta name="claude:search"[^>]*>/, head)
     .replace('<html lang="es">', `<html lang="es" data-static="1" data-page="${home ? '' : esc(p.id)}">`)
+    .replace(/<link rel="icon" href="data:[^"]*">\n?/, '')
     .replace('<!--SEO-->', body)
     .replace('<h1 id="t"></h1>', `<h1 id="t">${esc(p.title)}</h1>`)
     .replace('<p id="d"></p>', `<p id="d">${esc(p.desc)}</p>`)
@@ -64,7 +65,6 @@ fs.writeFileSync('dist/index.html', page(pages[0], true));
 for (const p of pages) { fs.mkdirSync('dist/' + p.path, { recursive: true }); fs.writeFileSync(`dist/${p.path}/index.html`, page(p, false)) }
 fs.writeFileSync('dist/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n<url><loc>${DOM}/</loc><lastmod>${today}</lastmod></url>\n` + pages.map(p => `<url><loc>${DOM}/${p.path}/</loc><lastmod>${today}</lastmod></url>`).join('\n') + '\n</urlset>\n');
 fs.writeFileSync('dist/robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${DOM}/sitemap.xml\n`);
-fs.writeFileSync('dist/favicon.svg', '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 34"><rect width="34" height="34" rx="8" fill="#0b0b0c"/><rect x="7" y="6" width="20" height="8" rx="2" fill="#ff6a13"/><g fill="#f5f2ed"><rect x="7" y="17" width="5" height="4" rx="1"/><rect x="14.5" y="17" width="5" height="4" rx="1"/><rect x="22" y="17" width="5" height="4" rx="1"/><rect x="7" y="23.5" width="5" height="4" rx="1"/><rect x="14.5" y="23.5" width="5" height="4" rx="1"/></g><rect x="22" y="23.5" width="5" height="4" rx="1" fill="#ff6a13"/></svg>');
 fs.writeFileSync('dist/404.html', page(pages[0], true).replace(/<link rel="canonical"[^>]*>/, '<meta name="robots" content="noindex">'));
 // Archivos estáticos tal cual (verificación de Google, imágenes, etc.)
 if (fs.existsSync('public')) fs.cpSync('public', 'dist', { recursive: true });
