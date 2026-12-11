@@ -58,4 +58,6 @@ fs.writeFileSync('dist/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<u
 fs.writeFileSync('dist/robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${DOM}/sitemap.xml\n`);
 fs.writeFileSync('dist/favicon.svg', '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 34"><rect width="34" height="34" rx="8" fill="#0b0b0c"/><rect x="7" y="6" width="20" height="8" rx="2" fill="#ff6a13"/><g fill="#f5f2ed"><rect x="7" y="17" width="5" height="4" rx="1"/><rect x="14.5" y="17" width="5" height="4" rx="1"/><rect x="22" y="17" width="5" height="4" rx="1"/><rect x="7" y="23.5" width="5" height="4" rx="1"/><rect x="14.5" y="23.5" width="5" height="4" rx="1"/></g><rect x="22" y="23.5" width="5" height="4" rx="1" fill="#ff6a13"/></svg>');
 fs.writeFileSync('dist/404.html', page(pages[0], true).replace(/<link rel="canonical"[^>]*>/, '<meta name="robots" content="noindex">'));
+// Archivos estáticos tal cual (verificación de Google, imágenes, etc.)
+if (fs.existsSync('public')) fs.cpSync('public', 'dist', { recursive: true });
 console.log(`OK: ${pages.length} calculadoras + portada en dist/`);
