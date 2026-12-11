@@ -5,6 +5,9 @@ import fs from 'node:fs';
 const DOM = 'https://elcalculista.es', BRAND = 'El Calculista';
 const tpl = fs.readFileSync('index.html', 'utf8');
 const seo = JSON.parse(fs.readFileSync('seo.json', 'utf8'));
+// Texto de «Cómo se calcula» de las calculadoras fijas, leído de la plantilla para que esté en el HTML
+const HOW = {};
+for (const m of tpl.matchAll(/\{id:'([a-z-]+)',t:'[^']*',d:'[^']*',\s*f:[\s\S]*?how:'((?:[^'\\]|\\.)*)'/g)) HOW[m[1]] = m[2];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
 const slug = x => String(x || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'calc';
 
@@ -14,7 +17,7 @@ if (fs.existsSync('calcs')) for (const f of fs.readdirSync('calcs').filter(f => 
   try { const d = JSON.parse(fs.readFileSync('calcs/' + f, 'utf8')); d.id = slug(d.id || d.t); extra.push(d) } catch (e) { console.warn('Ignorada', f, e.message) }
 }
 // Lista de páginas: fijas (orden de seo.json) + fábrica
-const pages = Object.entries(seo).map(([id, s]) => ({ id, path: id, title: s.title, desc: s.desc, faq: s.faq, how: '' }))
+const pages = Object.entries(seo).map(([id, s]) => ({ id, path: id, title: s.title, desc: s.desc, faq: s.faq, how: HOW[id] || '', html: true }))
   .concat(extra.map(d => ({ id: 'c-' + d.id, path: d.id, title: d.t, desc: d.d, faq: d.faq || [], how: d.how || '' })));
 
 const today = new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Madrid' });
@@ -39,6 +42,7 @@ function page(p, home) {
 <link rel="canonical" href="${url}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="${BRAND}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${url}"><meta property="og:locale" content="es_ES">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:image" content="${DOM}/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#0b0b0c">
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>`;
   const list = pages.map(q => `<li><a href="/${q.path}/"${q.id == p.id && !home ? ' aria-current="page"' : ''}>${esc(q.title.replace(/^Calculadora (de |del )?/i, '').replace(/^./, c => c.toUpperCase()))}</a></li>`).join('');
   const body = `${SEOCSS}<section class="band seo"><div class="wrap"><div>${faq.length ? '<h2>Preguntas frecuentes</h2>' + faq.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join('') : ''}</div>
@@ -48,7 +52,11 @@ function page(p, home) {
     .replace(/<title>[\s\S]*?<\/title>\s*<meta name="claude:search"[^>]*>/, head)
     .replace('<html lang="es">', `<html lang="es" data-static="1" data-page="${home ? '' : esc(p.id)}">`)
     .replace('<!--SEO-->', body)
-    .replace('<h1 id="t"></h1>', `<h1 id="t">${esc(p.title)}</h1>`);
+    .replace('<h1 id="t"></h1>', `<h1 id="t">${esc(p.title)}</h1>`)
+    .replace('<p id="d"></p>', `<p id="d">${esc(p.desc)}</p>`)
+    .replace('<div id="how"></div>', `<div id="how">${p.html ? p.how : esc(p.how)}</div>`)
+    .replace('<section class="band hero" id="hero" hidden>', home ? '<section class="band hero" id="hero">' : '<section class="band hero" id="hero" hidden>')
+    .replace('<section class="band cats" id="cats" hidden>', home ? '<section class="band cats" id="cats">' : '<section class="band cats" id="cats" hidden>');
 }
 
 fs.rmSync('dist', { recursive: true, force: true }); fs.mkdirSync('dist');

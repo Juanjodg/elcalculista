@@ -2,7 +2,7 @@
 <html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Fábrica de calculadoras financieras</title>
-<meta name="claude:search" content="Fábrica y web de calculadoras financieras y laborales en español: sueldo neto, IRPF, bruto anual, horas extra, finiquito, IVA, interés compuesto, préstamos e hipotecas, inflación, objetivo de ahorro, rentabilidad anual (CAGR) e independencia financiera (FIRE). Se introducen cifras y el resultado aparece al instante; una fábrica crea calculadoras nuevas a partir de una descripción. Diseño oscuro en negro con cabecera naranja, cifras grandes y desgloses en barras.">
+<meta name="claude:search" content="Fábrica y web de calculadoras financieras y laborales en español: sueldo neto, IRPF, bruto anual, horas extra, finiquito, IVA, interés compuesto, préstamos e hipotecas, inflación, objetivo de ahorro, rentabilidad anual (CAGR) e independencia financiera (FIRE). Se introducen cifras y el resultado aparece al instante; una fábrica crea calculadoras nuevas a partir de una descripción. Diseño oscuro en negro y naranja, con buscador, portada por categorías, cifras grandes, gráficos interactivos y desgloses en barras.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@500;700;800&display=swap" rel="stylesheet">
 <style>
@@ -22,29 +22,59 @@ h1,h2,.big{margin:0;font-family:"Inter Tight",Inter,system-ui,sans-serif;font-we
 </style></head><body>
 
 <style>
-header{background:var(--hd);color:var(--on);padding-bottom:0}
-header .logo{display:inline-flex;align-items:center;gap:10px;color:var(--on);text-decoration:none;font:800 22px/1 "Inter Tight",Inter,sans-serif;letter-spacing:-.02em;margin-bottom:22px}
-header .logo svg{width:34px;height:34px;flex:none}
-header .claim{font:800 clamp(32px,5vw,52px)/1.05 "Inter Tight",Inter,sans-serif;letter-spacing:-.02em;margin:0;text-wrap:balance;max-width:20ch}
-header p{margin:10px 0 24px;max-width:60ch;color:rgba(11,11,12,.78);font-size:17px;font-weight:500}
-nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
-nav a{flex:none;color:var(--on);text-decoration:none;padding:12px 16px;min-height:44px;border-radius:8px 8px 0 0;font-weight:500;font-size:15px;white-space:nowrap}
-nav a:hover{background:rgba(0,0,0,.1)}
-nav a[aria-current]{background:var(--bg);color:var(--ink)}
-nav a:focus-visible{outline:2px solid var(--on);outline-offset:-4px}
-nav a[data-id=fabrica]{font-weight:700}nav a[data-id=fabrica]:not([aria-current]){background:var(--on);color:var(--a1);margin-left:6px}
+.top{position:sticky;top:0;z-index:20;background:rgba(11,11,12,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--rule)}
+.top .wrap{display:flex;align-items:center;gap:16px;min-height:64px;padding:0 max(5vw,16px)}
+.logo{display:inline-flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font:800 20px/1 "Inter Tight",Inter,sans-serif;letter-spacing:-.02em;flex:none}
+.logo svg{width:32px;height:32px;flex:none}
+.srch{position:relative;flex:1;max-width:460px;margin-left:auto}
+.srch input{width:100%;border:1px solid var(--rule);background:var(--card);color:var(--ink);border-radius:10px;padding:0 14px 0 40px;height:44px;font:16px Inter,sans-serif;outline:0}
+.srch input:focus{border-color:var(--a1);box-shadow:0 0 0 3px rgba(255,106,19,.25)}
+.srch>svg{position:absolute;left:13px;top:13px;width:18px;height:18px;stroke:var(--mut);fill:none;stroke-width:2}
+.sr{position:absolute;left:0;right:0;top:50px;background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:6px;list-style:none;margin:0;box-shadow:0 16px 40px rgba(0,0,0,.5)}
+.sr[hidden]{display:none}.sr a{display:block;padding:10px 12px;border-radius:8px;color:var(--ink);text-decoration:none}.sr a span{display:block;font-size:13px;color:var(--mut)}
+.sr a:hover,.sr a.on{background:#211f1d}.sr li.no{padding:10px 12px;color:var(--mut);font-size:14px}
+.fablink{flex:none;color:var(--on);background:var(--a1);text-decoration:none;font-weight:700;font-size:14px;padding:0 14px;height:40px;display:inline-flex;align-items:center;border-radius:10px}
+@media(max-width:640px){.logo b{display:none}.top .wrap{gap:10px}}
+.hero{background:var(--a1);color:var(--on)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h2{font-size:clamp(34px,5.4vw,60px);max-width:16ch}
+.hero p{margin:16px 0 22px;max-width:52ch;color:rgba(11,11,12,.8);font-size:18px;font-weight:500}
+.badges{display:flex;flex-wrap:wrap;gap:8px}.badges span{background:rgba(11,11,12,.1);border-radius:999px;padding:7px 14px;font-weight:600;font-size:14px}
+.demo{background:var(--bg);color:var(--ink);border-radius:20px;padding:24px;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.demo .l{color:var(--mut);font-size:14px}.demo .v{font:800 clamp(38px,5vw,56px)/1 "Inter Tight",sans-serif;color:var(--a1);margin:8px 0 16px;letter-spacing:-.02em;white-space:nowrap}
+.demo .in{display:flex;justify-content:space-between;border:1px solid var(--rule);border-radius:10px;padding:12px 14px;margin:8px 0 18px;font-weight:600}
+.demo .in em{font-style:normal;color:var(--mut);font-weight:500}
+.demo .sbar{margin:0 0 10px}.demo .k{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--mut)}.demo .k i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}}
+.cats h2{font-size:clamp(26px,3.4vw,36px);margin-bottom:6px}.cats>.wrap>p{color:var(--mut);margin:0 0 24px}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}
+.cc{background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:20px;scroll-margin-top:84px}
+.cc h3{display:flex;align-items:center;gap:12px;margin:0 0 10px;font:700 19px "Inter Tight",sans-serif}
+.ic{width:40px;height:40px;border-radius:10px;background:rgba(255,106,19,.14);display:grid;place-items:center;flex:none}.ic svg{width:22px;height:22px;stroke:var(--a1);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.cc a{display:flex;justify-content:space-between;gap:10px;padding:10px 4px;border-top:1px solid var(--rule);color:var(--ink);text-decoration:none;font-weight:500}
+.cc a:hover{color:var(--a1)}.cc a::after{content:"→";color:var(--mut)}
+.crumbs{font-size:14px;color:var(--mut);margin-bottom:14px;display:flex;flex-wrap:wrap;gap:6px}.crumbs a{color:var(--mut);text-decoration:none}.crumbs a:hover{color:var(--a1)}
+[hidden]{display:none!important}
 </style>
-<header class="band"><div class="wrap">
-<a class="logo" href="/" id="home"><svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="8" fill="#0b0b0c"/><rect x="7" y="6" width="20" height="8" rx="2" fill="#ff6a13"/><g fill="#f5f2ed"><rect x="7" y="17" width="5" height="4" rx="1"/><rect x="14.5" y="17" width="5" height="4" rx="1"/><rect x="22" y="17" width="5" height="4" rx="1"/><rect x="7" y="23.5" width="5" height="4" rx="1"/><rect x="14.5" y="23.5" width="5" height="4" rx="1"/></g><rect x="22" y="23.5" width="5" height="4" rx="1" fill="#ff6a13"/></svg>El Calculista</a>
-<div class="claim">Calculadoras de sueldo, impuestos y finanzas</div>
-<p>Haz los números antes de decidir: tu sueldo neto, el IRPF, un finiquito, cuánto crece tu dinero o cuánto cuesta un préstamo. Actualizadas con las cifras de 2026.</p>
-<nav id="nav" aria-label="Calculadoras"></nav>
+<header class="top"><div class="wrap">
+<a class="logo" href="/" id="home"><svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="8" fill="#ff6a13"/><rect x="7" y="6" width="20" height="8" rx="2" fill="#0b0b0c"/><g fill="#0b0b0c"><rect x="7" y="17" width="5" height="4" rx="1"/><rect x="14.5" y="17" width="5" height="4" rx="1"/><rect x="22" y="17" width="5" height="4" rx="1"/><rect x="7" y="23.5" width="5" height="4" rx="1"/><rect x="14.5" y="23.5" width="5" height="4" rx="1"/></g><rect x="22" y="23.5" width="5" height="4" rx="1" fill="#f5f2ed"/></svg><b>El Calculista</b></a>
+<div class="srch" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="sq" type="search" placeholder="Buscar calculadora: sueldo, IRPF, hipoteca…" aria-label="Buscar calculadora" autocomplete="off"><ul class="sr" id="sr" hidden></ul></div>
+<a class="fablink" href="#fabrica" id="fablink" hidden>+ Fábrica</a>
 </div></header>
+<section class="band hero" id="hero" hidden><div class="wrap">
+<div><h2>Calculadoras de sueldo, impuestos y finanzas</h2>
+<p>Haz los números antes de decidir: tu sueldo neto, el IRPF, un finiquito, cuánto crece tu dinero o cuánto cuesta una hipoteca. Gratis, sin registro y con las cifras oficiales de 2026.</p>
+<div class="badges"><span id="ncalc">13 calculadoras</span><span>Cifras 2026</span><span>Gratis y sin registro</span></div></div>
+<div class="demo" aria-label="Ejemplo de cálculo"><div class="l">Salario bruto anual</div><div class="in">30.000 €<em>14 pagas</em></div>
+<div class="l">Sueldo neto al mes</div><div class="v">1.651,71 €</div>
+<div class="sbar"><i style="width:77.1%;background:var(--a1)"></i><i style="width:16.4%;background:var(--a3)"></i><i style="width:6.5%;background:var(--a4)"></i></div>
+<div class="k"><span><i style="background:var(--a1)"></i>Neto 23.124 €</span><span><i style="background:var(--a3)"></i>IRPF 4.926 €</span><span><i style="background:var(--a4)"></i>S. Social 1.950 €</span></div></div>
+</div></section>
+<section class="band cats" id="cats" hidden><div class="wrap"><h2>Todas las calculadoras</h2><p>Elige por tema. Cada una explica cómo calcula y con qué cifras.</p><div class="cgrid" id="cgrid"></div></div></section>
 
 <style>
 .calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:clamp(24px,4vw,56px);align-items:start}
-.form h1{font-size:clamp(28px,4vw,36px);margin:0 0 6px}
-.form>p{color:var(--mut);margin:0 0 22px}
+.phead{margin-bottom:24px}.phead h1{font-size:clamp(30px,4.4vw,46px);margin:0 0 8px}.phead p{color:var(--mut);margin:0;max-width:62ch;font-size:17px}
 .fl{display:block;margin-bottom:16px}
 .fl>span:first-child{display:block;font-size:14px;font-weight:500;margin-bottom:6px}
 .inp{display:flex;align-items:center;border:1px solid var(--rule);border-radius:8px;background:var(--bg)}
@@ -69,6 +99,14 @@ nav a[data-id=fabrica]{font-weight:700}nav a[data-id=fabrica]:not([aria-current]
 .row b{font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums;text-align:right}.row em{font-style:normal;color:var(--mut);text-align:right;font-size:13px;font-variant-numeric:tabular-nums}
 .row span i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:8px;vertical-align:-1px}
 svg .gr{stroke:var(--rule)}svg .tk{fill:var(--mut);font:12px Inter,sans-serif}
+.fig svg{cursor:crosshair;touch-action:pan-y}.tip{position:absolute;pointer-events:none;background:#000;border:1px solid var(--rule);border-radius:10px;padding:8px 12px;font-size:13px;line-height:1.5;white-space:nowrap;box-shadow:0 8px 24px rgba(0,0,0,.5);z-index:2}
+.tip b{display:block;font-weight:600;color:var(--ink)}.tip i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:6px}
+.acts{display:flex;align-items:center;gap:12px;margin-top:16px;padding-top:16px;border-top:1px solid var(--rule)}
+.exb{padding-top:0}.excard{background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:clamp(18px,3vw,32px)}
+.excard h2{font-size:clamp(22px,3vw,28px);margin-bottom:6px}.excard p{color:var(--mut);margin:0 0 12px}
+.rel h2{font-size:26px;margin-bottom:16px}.rgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.rgrid a{display:block;background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:16px 18px;color:var(--ink);text-decoration:none}
+.rgrid a:hover{border-color:var(--a1)}.rgrid a b{display:block;font-weight:600;margin-bottom:4px}.rgrid a span{font-size:14px;color:var(--mut)}
 @media(max-width:760px){.calc{grid-template-columns:1fr}.res{order:-1}}
 </style>
 <style>
@@ -97,18 +135,20 @@ svg .gr{stroke:var(--rule)}svg .tk{fill:var(--mut);font:12px Inter,sans-serif}
 <p style="margin-top:14px"><button class="btn pri" id="save" type="button">Guardar en la web</button></p>
 <h3>Calculadoras creadas</h3><ul id="mine"></ul></div>
 </div></section>
-<main class="band"><div class="wrap calc">
-<form class="form" id="form" autocomplete="off"><h1 id="t"></h1><p id="d"></p><div id="fields"></div>
+<main class="band"><div class="wrap phead"><div class="crumbs" id="crumbs"></div><h1 id="t"></h1><p id="d"></p></div><div class="wrap calc">
+<form class="form" id="form" autocomplete="off"><div id="fields"></div>
 <button type="button" class="btn" id="reset">Restablecer valores</button></form>
 <section class="res" aria-live="polite">
 <p class="lab" id="lab"></p><div class="big" id="big"></div>
 <div class="stats" id="stats"></div>
 <div class="leg" id="leg"></div>
-<div id="bars" hidden></div><div class="fig"><svg id="ch" role="img" aria-label="Evolución año a año"></svg></div>
+<div id="bars" hidden></div><div class="fig" id="fig1"><svg id="ch" role="img" aria-label="Evolución año a año"></svg><div class="tip" id="tip1" hidden></div></div>
 <p class="lab" id="xl" style="font-size:13px;text-align:right;margin-top:4px">Años</p>
+<div class="acts"><button type="button" class="btn sm" id="share">Copiar enlace</button><span id="shs" class="mut"></span></div>
 </section>
 </div></main>
 
+<section class="band exb" id="exb" hidden><div class="wrap"><div class="excard"><h2 id="ext"></h2><p id="exs"></p><div class="fig" id="fig2"><svg id="ch2" role="img" aria-label="Gráfico comparativo"></svg><div class="tip" id="tip2" hidden></div></div></div></div></section>
 <style>
 .more{border-top:1px solid var(--rule)}
 .more .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:clamp(24px,4vw,56px)}
@@ -126,6 +166,7 @@ footer p{margin:0;max-width:75ch}
 <div><h2>Cómo se calcula</h2><div id="how"></div></div>
 <div><details id="det"><summary id="dsum">Ver tabla año a año</summary><div class="scroll"><table id="tab"></table></div></details></div>
 </div></section>
+<section class="band rel" id="relb"><div class="wrap"><h2>Calculadoras relacionadas</h2><div class="rgrid" id="rel"></div></div></section>
 <!--SEO-->
 <footer class="band"><div class="wrap"><p>Herramienta orientativa con fines educativos. Las calculadoras de inversión no tienen en cuenta impuestos ni comisiones. Las laborales usan las cifras de 2026 (SMI, cotizaciones, escala del IRPF de referencia) para un caso general; tu comunidad autónoma, convenio y situación familiar pueden cambiar el resultado. No constituye asesoramiento financiero ni fiscal. Las rentabilidades pasadas no garantizan las futuras.</p></div></footer>
 
@@ -213,6 +254,27 @@ c(v){const goal=v.g*12/(v.w/100),m=v.r/100/12;let b=v.pat,mo=0;const s=[b];while
 return{lab:ok?'Tiempo hasta la independencia financiera':'No se alcanza en 60 años con estos datos',big:ok?(mo/12).toLocaleString('es-ES',{maximumFractionDigits:1})+' años':'—',st:[['Cifra objetivo',F(goal)],['Renta mensual sostenible',F(goal*v.w/100/12)],['Patrimonio al llegar',F(b)]],s:[{n:'Patrimonio',c:'var(--a1)',v:s},{n:'Objetivo',c:'var(--ink)',v:s.map(()=>goal),d:1}]}}}
 ];
 
+// ---- Categorías ----
+const ICO={trabajo:'<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/>',
+impuestos:'<path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="m9 14 6-6"/><circle cx="9.5" cy="8.5" r="1"/><circle cx="14.5" cy="13.5" r="1"/>',
+ahorro:'<path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/>',
+vivienda:'<path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/>',
+otras:'<rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/>'};
+const CAT={trabajo:'Sueldo y trabajo',impuestos:'Impuestos',ahorro:'Ahorro e inversión',vivienda:'Préstamos y vivienda',otras:'Más calculadoras'};
+const CATOF={'sueldo-neto':'trabajo','bruto-anual':'trabajo','horas-extra':'trabajo',finiquito:'trabajo',irpf:'impuestos',iva:'impuestos','interes-compuesto':'ahorro',objetivo:'ahorro',rentabilidad:'ahorro',independencia:'ahorro',inflacion:'ahorro',prestamo:'vivienda'};
+const catOf=c=>CATOF[c.id]||(c.def&&CAT[c.def.cat]?c.def.cat:'otras');
+const icon=k=>`<span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true">${ICO[k]}</svg></span>`;
+// ---- Gráfico extra: cómo cambia según el bruto ----
+const RANGE=Array.from({length:45},(_,i)=>12000+i*2000);
+const exNeto=(v,B)=>{const n=np(v.p);return{t:'Tu sueldo neto según el salario bruto',s:`Neto al mes en ${n} pagas para cada salario bruto anual, con tu situación. El punto naranja eres tú.`,
+ xs:RANGE,fx:x=>FC(x),series:[{n:'Neto al mes',c:'var(--a1)',v:RANGE.map(x=>irpf(x,v.h,v.ct).net/n)}],fy:v=>FC(v),cur:B,
+ tip:i=>{const x=RANGE[i],r=irpf(x,v.h,v.ct);return[`Bruto ${F(x)}`,`Neto ${F(r.net/n)} al mes`,`IRPF efectivo ${P(r.tax/x*100)}`]}}};
+BASE.find(c=>c.id=='sueldo-neto').ex=v=>exNeto(v,v.B);
+BASE.find(c=>c.id=='irpf').ex=v=>({t:'Tu tipo efectivo de IRPF según el salario',s:'Qué porcentaje de tu sueldo bruto se va en IRPF. Sube poco a poco porque cada tramo solo grava su parte.',
+ xs:RANGE,fx:x=>FC(x),series:[{n:'Tipo efectivo',c:'var(--a1)',v:RANGE.map(x=>irpf(x,v.h,v.ct).tax/x*100)}],fy:y=>Math.round(y)+' %',cur:v.B,
+ tip:i=>{const x=RANGE[i],r=irpf(x,v.h,v.ct);return[`Bruto ${F(x)}`,`IRPF ${F(r.tax)} al año`,`Tipo efectivo ${P(r.tax/x*100)} · marginal ${r.mg} %`]}});
+BASE.find(c=>c.id=='bruto-anual').ex=v=>{const n=np(v.p);let lo=0,hi=2e6;for(let k=0;k<70;k++){const m=(lo+hi)/2;irpf(m,v.h,v.ct).net<v.N*n?lo=m:hi=m}return exNeto(v,hi)};
+
 // ================= FÁBRICA =================
 // Mini-lenguaje de fórmulas seguro (sin eval): + - * / ^ %, comparaciones, && ||, c ? a : b, funciones
 const FN={min:Math.min,max:Math.max,round:(x,d=0)=>Math.round(x*10**d)/10**d,abs:Math.abs,sqrt:Math.sqrt,ln:Math.log,log10:Math.log10,exp:Math.exp,pow:Math.pow,floor:Math.floor,ceil:Math.ceil,si:(c,a,b)=>c?a:b};
@@ -273,16 +335,22 @@ function rebuild(){
  const seen=new Set(),out=[];
  for(const d of shared.concat(local)){try{const c=build(d);if(!seen.has(c.id)&&!BASE.some(b=>b.id==c.id)){seen.add(c.id);c.shared=shared.includes(d);out.push(c)}}catch(e){}}
  C=BASE.concat(out);
- $('#nav').innerHTML=C.map(c=>`<a href="${href(c.id)}" data-id="${c.id}">${ESC(c.t)}</a>`).join('')+(STATIC?'':'<a href="#fabrica" data-id="fabrica">+ Fábrica</a>');
+ $('#ncalc').textContent=C.length+' calculadoras';$('#fablink').hidden=STATIC;
+ $('#cgrid').innerHTML=Object.keys(CAT).map(k=>{const l=C.filter(c=>catOf(c)==k);return l.length?`<div class="cc" id="cat-${k}"><h3>${icon(k)}${CAT[k]}</h3>${l.map(c=>`<a href="${href(c.id)}">${ESC(c.t)}</a>`).join('')}</div>`:''}).join('');
  $('#mine').innerHTML=out.length?out.map(c=>`<li><a href="#${c.id}">${ESC(c.t)}</a><span>${c.shared?'en la web':'solo en este navegador'}</span><button class="btn sm" data-ed="${c.id}">Editar</button><button class="btn sm" data-del="${c.id}">Borrar</button></li>`).join(''):'<li class="mut">Aún no has guardado ninguna.</li>';
  mark();
 }
-function mark(){document.querySelectorAll('#nav a').forEach(a=>{const on=a.dataset.id==(!STATIC&&location.hash.slice(1)=='fabrica'?'fabrica':cur?.id);if(on){a.setAttribute('aria-current','page');a.scrollIntoView({block:'nearest',inline:'nearest'})}else a.removeAttribute('aria-current')})}
+function mark(){}
 function show(id){
  const fab=id=='fabrica';$('#fab').hidden=!fab;
  cur=fab?draft:(C.find(c=>c.id==id)||C[0]);mark();
  if(fab)$('#js').value=JSON.stringify(draft.def,null,1);
  $('#t').textContent=cur.t;$('#d').textContent=cur.d;
+ const home=!fab&&(STATIC?!PAGE:!id);$('#hero').hidden=!home;$('#cats').hidden=!home;
+ const k=catOf(cur),hm=STATIC?'/':'#';
+ $('#crumbs').innerHTML=fab?'<a href="'+hm+'">Inicio</a><span>›</span><span>Fábrica</span>':`<a href="${hm}">Inicio</a><span>›</span><a href="${STATIC?'/#cat-'+k:'#'}">${CAT[k]}</a><span>›</span><span>${ESC(cur.t)}</span>`;
+ const rel=C.filter(c=>c!==cur&&catOf(c)==k).concat(C.filter(c=>c!==cur&&catOf(c)!=k)).slice(0,4);
+ $('#rel').innerHTML=rel.map(c=>`<a href="${href(c.id)}"><b>${ESC(c.t)}</b><span>${ESC(c.d)}</span></a>`).join('');
  if(cur.custom)$('#how').textContent=cur.how||'';else $('#how').innerHTML=cur.how;
  const sv=st[cur.id]||{};
  $('#fields').innerHTML=cur.f.map(([k,l,u,d,mn,mx,sp])=>{const val=sv[k]??d;return Array.isArray(u)
@@ -306,36 +374,63 @@ function calc(){
   const tb=R.tb||{h:['Concepto','Importe'],r:R.br.map(x=>[x.n,F2(x.v)])};
   $('#dsum').textContent=R.tbLab||(R.tb?'Ver cálculo por tramos':'Ver desglose');
   $('#tab').innerHTML=`<thead><tr>${tb.h.map(h=>`<th>${ESC(h)}</th>`).join('')}</tr></thead><tbody>${tb.r.map(r=>`<tr>${r.map(c=>`<td>${ESC(c)}</td>`).join('')}</tr>`).join('')}</tbody>`;
-  return;
+  drawEx(v);return;
  }
  $('#dsum').textContent='Ver tabla año a año';
  $('#leg').innerHTML=R.s.map(x=>`<span><i class="${x.d?'d':''}" style="${x.d?'':'background:'+x.c}"></i>${x.n}</span>`).join('');
  const n=R.s[0].v.length;
  $('#tab').innerHTML=`<thead><tr><th>Año</th>${R.s.map(x=>`<th>${x.n}</th>`).join('')}${R.stack?'<th>Total</th>':''}</tr></thead><tbody>`+
   Array.from({length:n},(_,i)=>`<tr><td>${i}</td>${R.s.map(x=>`<td>${F(x.v[i])}</td>`).join('')}${R.stack?`<td>${F(R.s.reduce((a,x)=>a+x.v[i],0))}</td>`:''}</tr>`).join('')+'</tbody>';
- draw();
+ draw();drawEx(v);
 }
 const nice=m=>{if(!(m>0))return 1;const p=10**Math.floor(Math.log10(m)),k=m/p;return(k<=1?1:k<=2?2:k<=2.5?2.5:k<=5?5:10)*p};
-const s=$('#ch');
-function draw(){
- const W=s.clientWidth,H=s.clientHeight;if(!R||!R.s||!W||!H)return;
- const L=W<520?52:68,Rm=12,T=10,B=26,n=R.s[0].v.length-1;
- let mx=0;
- if(R.stack){for(let i=0;i<=n;i++)mx=Math.max(mx,R.s.reduce((a,x)=>a+x.v[i],0))}else R.s.forEach(x=>x.v.forEach(y=>{mx=Math.max(mx,y)}));
- mx=nice(mx);
- const X=i=>L+(W-L-Rm)*(n?i/n:0),Y=v=>T+(H-T-B)*(1-v/mx);
+// ---- Gráficos con tooltip ----
+const P1={svg:$('#ch'),tip:$('#tip1'),sp:null},P2={svg:$('#ch2'),tip:$('#tip2'),sp:null};
+function plot(P){
+ const s=P.svg,sp=P.sp,W=s.clientWidth,H=s.clientHeight;if(!sp||!W||!H)return;
+ const L=W<520?52:68,Rm=14,T=12,B=28,n=sp.xs.length-1;
+ let mx=0;if(sp.stack){for(let i=0;i<=n;i++)mx=Math.max(mx,sp.series.reduce((a,x)=>a+x.v[i],0))}else sp.series.forEach(x=>x.v.forEach(y=>{mx=Math.max(mx,y)}));
+ const st=nice(mx/4),nt=Math.max(1,Math.ceil(mx/st-1e-9));mx=st*nt;const X=i=>L+(W-L-Rm)*(n?i/n:0),Y=v=>T+(H-T-B)*(1-Math.max(v,0)/mx);P.X=X;P.Y=Y;P.L=L;P.Rm=Rm;P.n=n;P.W=W;P.T=T;P.B=B;P.H=H;
  let o='';
- for(let k=0;k<=4;k++){const y=Y(mx*k/4);o+=`<line class="gr" x1="${L}" x2="${W-Rm}" y1="${y}" y2="${y}"/><text class="tk" x="${L-8}" y="${y+4}" text-anchor="end">${FC(mx*k/4)}</text>`}
- const stp=Math.max(1,Math.ceil(n/(W<520?4:8)));
- for(let i=0;i<=n;i+=stp)o+=`<text class="tk" x="${X(i)}" y="${H-6}" text-anchor="middle">${i}</text>`;
- if(R.stack){let base=Array(n+1).fill(0);R.s.forEach(x=>{const top=base.map((b,i)=>b+x.v[i]);const pts=top.map((v,i)=>`${X(i)},${Y(v)}`).concat(base.map((v,i)=>`${X(i)},${Y(v)}`).reverse()).join(' ');o+=`<polygon points="${pts}" style="fill:${x.c}"/>`;base=top})}
- else R.s.forEach((x,j)=>{const pts=x.v.map((v,i)=>`${X(i)},${Y(v)}`).join(' ');if(!j)o+=`<polygon points="${X(0)},${Y(0)} ${pts} ${X(n)},${Y(0)}" style="fill:${x.c};opacity:.15"/>`;o+=`<polyline points="${pts}" style="fill:none;stroke:${x.c};stroke-width:2.5${x.d?';stroke-dasharray:6 5':''}"/>`});
+ for(let k=0;k<=nt;k++){const y=Y(st*k);o+=`<line class="gr" x1="${L}" x2="${W-Rm}" y1="${y}" y2="${y}"/><text class="tk" x="${L-8}" y="${y+4}" text-anchor="end">${ESC(sp.fy(st*k))}</text>`}
+ const stp=Math.max(1,Math.ceil(n/(W<520?4:7)));
+ for(let i=0;i<=n;i+=stp)o+=`<text class="tk" x="${X(i)}" y="${H-8}" text-anchor="middle">${ESC(sp.fx(sp.xs[i]))}</text>`;
+ if(sp.stack){let base=Array(n+1).fill(0);sp.series.forEach(x=>{const top=base.map((b,i)=>b+x.v[i]);const pts=top.map((v,i)=>`${X(i)},${Y(v)}`).concat(base.map((v,i)=>`${X(i)},${Y(v)}`).reverse()).join(' ');o+=`<polygon points="${pts}" style="fill:${x.c}"/>`;base=top})}
+ else sp.series.forEach((x,j)=>{const pts=x.v.map((v,i)=>`${X(i)},${Y(v)}`).join(' ');if(!j)o+=`<polygon points="${X(0)},${Y(0)} ${pts} ${X(n)},${Y(0)}" style="fill:${x.c};opacity:.14"/>`;o+=`<polyline points="${pts}" style="fill:none;stroke:${x.c};stroke-width:2.5;stroke-linejoin:round${x.d?';stroke-dasharray:6 5':''}"/>`});
+ if(sp.cur!=null&&n){const xs=sp.xs,c=Math.min(Math.max(sp.cur,xs[0]),xs[n]);let i=0;while(i<n-1&&xs[i+1]<c)i++;const f=(c-xs[i])/((xs[i+1]-xs[i])||1),fi=i+f,v=sp.series[0].v,yv=v[i]+(v[i+1]-v[i])*f,cx=X(fi),cy=Y(yv);
+  o+=`<line x1="${cx}" x2="${cx}" y1="${cy}" y2="${H-B}" style="stroke:var(--a1);stroke-dasharray:3 4"/><circle cx="${cx}" cy="${cy}" r="7" style="fill:var(--a1);stroke:var(--bg);stroke-width:3"/>`}
+ o+=`<line class="hv" x1="0" x2="0" y1="${T}" y2="${H-B}" style="stroke:var(--mut);opacity:0"/>`;
  s.innerHTML=o;
 }
-const ro=new ResizeObserver(draw);ro.observe(s);
+function hover(P,e){
+ if(!P.sp||!P.X)return;const r=P.svg.getBoundingClientRect(),px=e.clientX-r.left,i=Math.round((px-P.L)/(P.W-P.L-P.Rm)*P.n);
+ const ln=P.svg.querySelector('.hv');if(i<0||i>P.n){leave(P);return}
+ const x=P.X(i);ln.setAttribute('x1',x);ln.setAttribute('x2',x);ln.style.opacity=.6;
+ const sp=P.sp,lines=sp.tip?sp.tip(i):[sp.fx(sp.xs[i])].concat(sp.series.map(z=>`<i style="background:${z.c}"></i>${ESC(z.n)}: ${ESC(sp.fv?sp.fv(z.v[i]):F(z.v[i]))}`));
+ P.tip.innerHTML=lines.map((l,j)=>j?`<div>${sp.tip?ESC(l):l}</div>`:`<b>${ESC(l)}</b>`).join('');P.tip.hidden=false;
+ const tw=P.tip.offsetWidth,left=x+14+tw>P.W?x-14-tw:x+14;P.tip.style.left=Math.max(0,left)+'px';P.tip.style.top=Math.max(0,e.clientY-r.top-40)+'px';
+}
+function leave(P){P.tip.hidden=true;const ln=P.svg.querySelector('.hv');if(ln)ln.style.opacity=0}
+for(const P of [P1,P2]){P.svg.addEventListener('pointermove',e=>hover(P,e));P.svg.addEventListener('pointerleave',()=>leave(P));new ResizeObserver(()=>plot(P)).observe(P.svg)}
+function draw(){P1.sp=R&&R.s?{xs:R.s[0].v.map((_,i)=>i),series:R.s,stack:R.stack,fx:i=>i,fy:FC,tip:null,fv:F,cur:null}:null;if(P1.sp){const fx0=P1.sp.fx;P1.sp.fx=i=>i;P1.sp.tip=i=>[`Año ${i}`].concat(R.s.map(z=>`${z.n}: ${F(z.v[i])}`)).concat(R.stack?[`Total: ${F(R.s.reduce((a,z)=>a+z.v[i],0))}`]:[])}plot(P1)}
+function drawEx(v){const ex=cur.ex?cur.ex(v):null;$('#exb').hidden=!ex;if(!ex){P2.sp=null;return}$('#ext').textContent=ex.t;$('#exs').textContent=ex.s;P2.sp=ex;plot(P2)}
+
 $('#form').addEventListener('input',calc);$('#form').addEventListener('change',calc);
 $('#form').addEventListener('submit',e=>e.preventDefault());
 $('#reset').addEventListener('click',()=>{delete st[cur.id];show(location.hash.slice(1))});
+
+// ---- buscador ----
+const norm=x=>String(x).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+const sq=$('#sq'),sr=$('#sr');let hits=[],sel=0;
+function srch(){const q=norm(sq.value.trim());if(!q){sr.hidden=true;return}
+ hits=C.filter(c=>norm(c.t+' '+c.d+' '+CAT[catOf(c)]).includes(q)).slice(0,8);sel=0;
+ sr.innerHTML=hits.length?hits.map((c,i)=>`<li><a href="${href(c.id)}"${i?'':' class="on"'}>${ESC(c.t)}<span>${ESC(CAT[catOf(c)])}</span></a></li>`).join(''):'<li class="no">Sin resultados. Prueba con «sueldo», «IRPF» o «hipoteca».</li>';sr.hidden=false}
+sq.addEventListener('input',srch);sq.addEventListener('focus',srch);
+sq.addEventListener('keydown',e=>{if(sr.hidden||!hits.length)return;if(e.key=='ArrowDown'||e.key=='ArrowUp'){e.preventDefault();sel=(sel+(e.key=='ArrowDown'?1:hits.length-1))%hits.length;sr.querySelectorAll('a').forEach((a,i)=>a.classList.toggle('on',i==sel))}
+ if(e.key=='Enter'){e.preventDefault();location.href=href(hits[sel].id);sr.hidden=true;sq.blur()}if(e.key=='Escape'){sr.hidden=true}});
+document.addEventListener('click',e=>{if(!e.target.closest('.srch'))sr.hidden=true});
+sr.addEventListener('click',()=>{sr.hidden=true;sq.value=''});
+$('#share').addEventListener('click',async()=>{const u=location.href;try{await navigator.clipboard.writeText(u);$('#shs').textContent='Enlace copiado'}catch(e){$('#shs').textContent=u}});
 
 // ---- acciones de la fábrica ----
 const say=(m,bad)=>{const e=$('#gst');e.textContent=m;e.className=bad?'bad':''};
@@ -353,7 +448,7 @@ const PROMPT=q=>`Eres el motor de una web española de calculadoras financieras 
 Devuelve SOLO un objeto JSON, sin texto alrededor, con esta forma:
 {"id":"slug-corto","t":"Título corto","d":"Una frase sobre qué calcula","how":"Explicación de las fórmulas en texto plano, 2-4 frases; cita las cifras legales de España que uses y su año",
 "f":[{"k":"clave","l":"Etiqueta","u":"€","d":1000,"min":0,"max":1000000,"step":10}],
-"o":[{"k":"clave","l":"Etiqueta","e":"fórmula","fmt":"eur"}],"barras":"Título del desglose"}
+"o":[{"k":"clave","l":"Etiqueta","e":"fórmula","fmt":"eur"}],"barras":"Título del desglose","cat":"trabajo"}
 Reglas:
 - "f": de 2 a 8 campos. "u" es la unidad corta (€, %, años, meses, h, días...) o, para elegir entre opciones, una lista de textos: entonces el campo vale 0, 1, 2... según la opción.
 - Los porcentajes se introducen como número (7 significa 7 %): divide entre 100 en la fórmula.
@@ -362,6 +457,7 @@ Reglas:
 - "fmt": eur (euros sin decimales), eur2 (con céntimos), pct (el valor ya en %), num, anos o meses.
 - El primer resultado no oculto es el resultado principal grande. Los 4 siguientes visibles se muestran debajo.
 - "oculto": true para pasos intermedios. "bar": true en 2 a 4 resultados en euros que sumen un total con sentido, para dibujar un desglose; si no tiene sentido, no pongas ninguno.
+- "cat": la categoría: trabajo (sueldo, nómina, empleo), impuestos, ahorro (ahorro e inversión), vivienda (préstamos, hipoteca, alquiler) u otras.
 - Valores por defecto realistas para España en 2026. Claves en minúsculas, sin acentos ni espacios. Todo en español de España.`;
 $('#go').addEventListener('click',async()=>{const q=$('#q').value.trim();if(!q){say('Escribe primero qué calculadora quieres.',1);return}if(!sample)return;
  const btn=$('#go');btn.disabled=true;say('Diseñando la calculadora…');
@@ -375,7 +471,7 @@ $('#go').addEventListener('click',async()=>{const q=$('#q').value.trim();if(!q){
 // ---- capacidades (solo dentro de Claude; fuera funciona en modo local) ----
 rebuild();
 if(STATIC){show(C.some(c=>c.id==PAGE)?PAGE:C.some(c=>c.id=='c-'+PAGE)?'c-'+PAGE:'sueldo-neto')}
-else{$('#home').href='#sueldo-neto';addEventListener('hashchange',()=>show(location.hash.slice(1)));show(location.hash.slice(1))}
+else{$('#home').href='#';addEventListener('hashchange',()=>{show(location.hash.slice(1));scrollTo(0,0)});show(location.hash.slice(1))}
 if(!STATIC&&window.claude&&claude.use){
  claude.use('sample').then(x=>{sample=x;$('#gen').hidden=!x;$('#noai').hidden=!!x}).catch(()=>{});
  claude.use('db').then(d=>{if(!d)return;db=d;const tm=setTimeout(()=>{},10000);
